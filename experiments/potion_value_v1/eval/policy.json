@@ -1,0 +1,72 @@
+{
+  "sha256": {
+    "model": "fddecea936e40bc2ce2303c84ba66db9ec9ff246e35fdc5431716c69cd1d795c",
+    "baseline": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e"
+  },
+  "floor": 3,
+  "valid": {
+    "baseline": {
+      "wins": 256,
+      "hp": 18148,
+      "used": 10,
+      "probes": 0,
+      "utility": 18118.0
+    },
+    "cards": {
+      "wins": 256,
+      "hp": 18440,
+      "used": 204,
+      "probes": 0,
+      "utility": 17828.0
+    },
+    "old_gate": {
+      "wins": 256,
+      "hp": 18373,
+      "used": 68,
+      "probes": 744,
+      "utility": 18169.0
+    },
+    "value_only": {
+      "wins": 256,
+      "hp": 18382,
+      "used": 70,
+      "probes": 0,
+      "utility": 18172.0
+    },
+    "learn_0": {
+      "wins": 256,
+      "hp": 18388,
+      "used": 69,
+      "probes": 656,
+      "utility": 18181.0
+    },
+    "learn_1": {
+      "wins": 256,
+      "hp": 18381,
+      "used": 65,
+      "probes": 254,
+      "utility": 18186.0
+    },
+    "learn_2": {
+      "wins": 256,
+      "hp": 18367,
+      "used": 56,
+      "probes": 152,
+      "utility": 18199.0
+    },
+    "learn_3": {
+      "wins": 256,
+      "hp": 18353,
+      "used": 48,
+      "probes": 100,
+      "utility": 18209.0
+    },
+    "learn_4": {
+      "wins": 256,
+      "hp": 18291,
+      "used": 37,
+      "probes": 52,
+      "utility": 18180.0
+    }
+  }
+}

@@ -72,6 +72,8 @@ class Trial:
                 raise RuntimeError("推演超过 200 步")
             if first is not None:
                 j, first = first, None
+            elif o.num_actions == 1 and blocked_slot is None:
+                j = 0
             else:
                 lg = self.score(o)
                 j = int(lg.argmax()) if blocked_slot is None else without_bottle(o, lg, blocked_slot)
@@ -87,6 +89,11 @@ class Trial:
             copy = sim.step(j)
         same_visible(o, copy)
         sim.save(0)
+        return self.probe_saved(o, use, defer)
+
+    def probe_saved(self, o, use, defer):
+        """槽 0 存放当前决策，槽 1 临时存放同一个重采样未来。调用方需要自行恢复。"""
+        sim = self.mirror
         slot = int(o.tok_feats[o.cand_ints[use, 1], 0])
         arms = {"U": [], "D": [], "B": []}
         for w in range(self.worlds):

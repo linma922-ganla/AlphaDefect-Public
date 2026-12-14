@@ -1,0 +1,533 @@
+{
+  "seed_count": 2816,
+  "selected_floor": 3,
+  "cost": 3.0,
+  "model_parameters": 4609,
+  "splits": {
+    "train": {
+      "n": 10390,
+      "rmse": 2.057579278945923,
+      "mae": 1.142568588256836,
+      "positive": 1728,
+      "pred_positive": 1519,
+      "true_positive": 1019,
+      "constant_rmse": 2.846123218536377,
+      "fights": 2048,
+      "potions": {
+        "BLOCK_POTION": 256,
+        "FIRE_POTION": 256,
+        "EXPLOSIVE_AMPOULE": 256,
+        "ENERGY_POTION": 256,
+        "SWIFT_POTION": 256,
+        "STRENGTH_POTION": 256,
+        "FOCUS_POTION": 256,
+        "DEXTERITY_POTION": 256
+      },
+      "samples_differing_db": 301
+    },
+    "valid": {
+      "n": 1312,
+      "rmse": 2.1079280376434326,
+      "mae": 1.1423040628433228,
+      "positive": 203,
+      "pred_positive": 187,
+      "true_positive": 110,
+      "constant_rmse": 2.596747875213623,
+      "fights": 256,
+      "potions": {
+        "BLOCK_POTION": 32,
+        "FIRE_POTION": 32,
+        "EXPLOSIVE_AMPOULE": 32,
+        "ENERGY_POTION": 32,
+        "SWIFT_POTION": 32,
+        "STRENGTH_POTION": 32,
+        "FOCUS_POTION": 32,
+        "DEXTERITY_POTION": 32
+      },
+      "samples_differing_db": 57
+    },
+    "test": {
+      "n": 2674,
+      "rmse": 2.3484625816345215,
+      "mae": 1.3039926290512085,
+      "positive": 432,
+      "pred_positive": 376,
+      "true_positive": 226,
+      "constant_rmse": 2.8685338497161865,
+      "fights": 512,
+      "potions": {
+        "BLOCK_POTION": 64,
+        "FIRE_POTION": 64,
+        "EXPLOSIVE_AMPOULE": 64,
+        "ENERGY_POTION": 64,
+        "SWIFT_POTION": 64,
+        "STRENGTH_POTION": 64,
+        "FOCUS_POTION": 64,
+        "DEXTERITY_POTION": 64
+      },
+      "samples_differing_db": 94
+    }
+  },
+  "test": {
+    "baseline": {
+      "wins": 512,
+      "hp": 36226,
+      "used": 14,
+      "probes": 0,
+      "utility": 36184.0
+    },
+    "cards": {
+      "wins": 512,
+      "hp": 37010,
+      "used": 402,
+      "probes": 0,
+      "utility": 35804.0
+    },
+    "old_gate": {
+      "wins": 512,
+      "hp": 36888,
+      "used": 166,
+      "probes": 1350,
+      "utility": 36390.0
+    },
+    "value_only": {
+      "wins": 512,
+      "hp": 36748,
+      "used": 137,
+      "probes": 0,
+      "utility": 36337.0
+    },
+    "trained": {
+      "wins": 512,
+      "hp": 36699,
+      "used": 97,
+      "probes": 171,
+      "utility": 36408.0
+    }
+  },
+  "comparisons": {
+    "baseline": {
+      "both": 512,
+      "hp_more": 77,
+      "hp_same": 432,
+      "hp_less": 3,
+      "extra_bottle_without_hp": 9,
+      "hp": {
+        "total": 473.0,
+        "mean": 0.923828125,
+        "ci95": [
+          0.71875,
+          1.142578125
+        ]
+      },
+      "used": {
+        "total": 83.0,
+        "mean": 0.162109375,
+        "ci95": [
+          0.130859375,
+          0.193359375
+        ]
+      },
+      "net": {
+        "total": 224.0,
+        "mean": 0.4375,
+        "ci95": [
+          0.291015625,
+          0.5898925781249993
+        ]
+      }
+    },
+    "cards": {
+      "both": 512,
+      "hp_more": 19,
+      "hp_same": 352,
+      "hp_less": 141,
+      "extra_bottle_without_hp": 4,
+      "hp": {
+        "total": -311.0,
+        "mean": -0.607421875,
+        "ci95": [
+          -0.77734375,
+          -0.43359375
+        ]
+      },
+      "used": {
+        "total": -305.0,
+        "mean": -0.595703125,
+        "ci95": [
+          -0.62890625,
+          -0.5625
+        ]
+      },
+      "net": {
+        "total": 604.0,
+        "mean": 1.1796875,
+        "ci95": [
+          1.0078125,
+          1.35546875
+        ]
+      }
+    },
+    "old_gate": {
+      "both": 512,
+      "hp_more": 7,
+      "hp_same": 449,
+      "hp_less": 56,
+      "extra_bottle_without_hp": 4,
+      "hp": {
+        "total": -189.0,
+        "mean": -0.369140625,
+        "ci95": [
+          -0.515625,
+          -0.236328125
+        ]
+      },
+      "used": {
+        "total": -69.0,
+        "mean": -0.134765625,
+        "ci95": [
+          -0.166015625,
+          -0.10546875
+        ]
+      },
+      "net": {
+        "total": 18.0,
+        "mean": 0.03515625,
+        "ci95": [
+          -0.08203125,
+          0.15234375
+        ]
+      }
+    },
+    "value_only": {
+      "both": 512,
+      "hp_more": 5,
+      "hp_same": 478,
+      "hp_less": 29,
+      "extra_bottle_without_hp": 0,
+      "hp": {
+        "total": -49.0,
+        "mean": -0.095703125,
+        "ci95": [
+          -0.1953125,
+          0.0078125
+        ]
+      },
+      "used": {
+        "total": -40.0,
+        "mean": -0.078125,
+        "ci95": [
+          -0.099609375,
+          -0.056640625
+        ]
+      },
+      "net": {
+        "total": 71.0,
+        "mean": 0.138671875,
+        "ci95": [
+          0.0546875,
+          0.234375
+        ]
+      }
+    }
+  },
+  "potions": {
+    "BLOCK_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4529,
+        "used": 0,
+        "probes": 0,
+        "utility": 4529.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4704,
+        "used": 59,
+        "probes": 0,
+        "utility": 4527.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4694,
+        "used": 26,
+        "probes": 164,
+        "utility": 4616.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4714,
+        "used": 42,
+        "probes": 0,
+        "utility": 4588.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4695,
+        "used": 23,
+        "probes": 59,
+        "utility": 4626.0
+      }
+    },
+    "FIRE_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4568,
+        "used": 7,
+        "probes": 0,
+        "utility": 4547.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4658,
+        "used": 64,
+        "probes": 0,
+        "utility": 4466.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4671,
+        "used": 33,
+        "probes": 338,
+        "utility": 4572.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4625,
+        "used": 24,
+        "probes": 0,
+        "utility": 4553.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4646,
+        "used": 21,
+        "probes": 29,
+        "utility": 4583.0
+      }
+    },
+    "EXPLOSIVE_AMPOULE": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4580,
+        "used": 7,
+        "probes": 0,
+        "utility": 4559.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4713,
+        "used": 64,
+        "probes": 0,
+        "utility": 4521.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4692,
+        "used": 35,
+        "probes": 205,
+        "utility": 4587.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4693,
+        "used": 32,
+        "probes": 0,
+        "utility": 4597.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4673,
+        "used": 24,
+        "probes": 42,
+        "utility": 4601.0
+      }
+    },
+    "ENERGY_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4549,
+        "used": 0,
+        "probes": 0,
+        "utility": 4549.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4613,
+        "used": 61,
+        "probes": 0,
+        "utility": 4430.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4588,
+        "used": 9,
+        "probes": 126,
+        "utility": 4561.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4564,
+        "used": 4,
+        "probes": 0,
+        "utility": 4552.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4555,
+        "used": 2,
+        "probes": 5,
+        "utility": 4549.0
+      }
+    },
+    "SWIFT_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4516,
+        "used": 0,
+        "probes": 0,
+        "utility": 4516.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4590,
+        "used": 26,
+        "probes": 0,
+        "utility": 4512.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4565,
+        "used": 12,
+        "probes": 31,
+        "utility": 4529.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4595,
+        "used": 17,
+        "probes": 0,
+        "utility": 4544.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4576,
+        "used": 12,
+        "probes": 17,
+        "utility": 4540.0
+      }
+    },
+    "STRENGTH_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4484,
+        "used": 0,
+        "probes": 0,
+        "utility": 4484.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4580,
+        "used": 64,
+        "probes": 0,
+        "utility": 4388.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4581,
+        "used": 20,
+        "probes": 258,
+        "utility": 4521.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4532,
+        "used": 7,
+        "probes": 0,
+        "utility": 4511.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4532,
+        "used": 6,
+        "probes": 8,
+        "utility": 4514.0
+      }
+    },
+    "FOCUS_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4486,
+        "used": 0,
+        "probes": 0,
+        "utility": 4486.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4486,
+        "used": 0,
+        "probes": 0,
+        "utility": 4486.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4486,
+        "used": 0,
+        "probes": 0,
+        "utility": 4486.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4489,
+        "used": 6,
+        "probes": 0,
+        "utility": 4471.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4486,
+        "used": 4,
+        "probes": 6,
+        "utility": 4474.0
+      }
+    },
+    "DEXTERITY_POTION": {
+      "baseline": {
+        "wins": 64,
+        "hp": 4514,
+        "used": 0,
+        "probes": 0,
+        "utility": 4514.0
+      },
+      "cards": {
+        "wins": 64,
+        "hp": 4666,
+        "used": 64,
+        "probes": 0,
+        "utility": 4474.0
+      },
+      "old_gate": {
+        "wins": 64,
+        "hp": 4611,
+        "used": 31,
+        "probes": 228,
+        "utility": 4518.0
+      },
+      "value_only": {
+        "wins": 64,
+        "hp": 4536,
+        "used": 5,
+        "probes": 0,
+        "utility": 4521.0
+      },
+      "trained": {
+        "wins": 64,
+        "hp": 4536,
+        "used": 5,
+        "probes": 5,
+        "utility": 4521.0
+      }
+    }
+  },
+  "shared_probes": 1402
+}
