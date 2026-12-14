@@ -49,6 +49,14 @@ public static class Server
                 switch (op)
                 {
 #if WITH_OBS
+                    case "potion_scene" when Encoder is ObsAdapter sceneAdapter:
+                        s = null;
+                        s = sceneAdapter.StartPotionScene(req);
+                        reply = Encoder.Encode(s);
+                        break;
+                    case "potion_offer" when Encoder is ObsAdapter:
+                        reply = ObsAdapter.SampleOffer(req);
+                        break;
                     // 独立配对实验，不依赖游戏存档。正常 reset / transplant 路径不变。
                     case "potion_trial" when Encoder is ObsAdapter adapter:
                         s = null;

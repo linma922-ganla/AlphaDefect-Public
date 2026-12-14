@@ -7,7 +7,7 @@ namespace Sts2SimServe;
 /// 移植版观测编码器：把搜索服务的会话（sts2-sim 的当前战斗、候选、挂起的选牌）接到 Observation.Build 上，产出格式 19 的帧。
 /// 根帧（搜索起点那一帧，真实引擎给的）在 SetRoot 里设：整局层面、战斗中不变的字段从它沿用；步数 = 根帧头部 13 + 设根帧之后会话执行的决策数。
 /// </summary>
-public sealed class ObsAdapter : IObsEncoder
+public sealed partial class ObsAdapter : IObsEncoder
 {
     readonly RunSession _run = new();
     int _steps0;

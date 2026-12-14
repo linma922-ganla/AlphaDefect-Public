@@ -1,0 +1,194 @@
+[
+  {
+    "id": "FOCUS_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "ESSENCE_OF_DARKNESS",
+    "rarity": "Rare"
+  },
+  {
+    "id": "POTION_OF_CAPACITY",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "ATTACK_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "BEETLE_JUICE",
+    "rarity": "Rare"
+  },
+  {
+    "id": "BLESSING_OF_THE_FORGE",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "BLOCK_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "BOTTLED_POTENTIAL",
+    "rarity": "Rare"
+  },
+  {
+    "id": "CLARITY",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "COLORLESS_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "CURE_ALL",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "DEXTERITY_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "DISTILLED_CHAOS",
+    "rarity": "Rare"
+  },
+  {
+    "id": "DROPLET_OF_PRECOGNITION",
+    "rarity": "Rare"
+  },
+  {
+    "id": "DUPLICATOR",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "ENERGY_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "ENTROPIC_BREW",
+    "rarity": "Rare"
+  },
+  {
+    "id": "EXPLOSIVE_AMPOULE",
+    "rarity": "Common"
+  },
+  {
+    "id": "FAIRY_IN_A_BOTTLE",
+    "rarity": "Rare"
+  },
+  {
+    "id": "FIRE_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "FLEX_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "FORTIFIER",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "FRUIT_JUICE",
+    "rarity": "Rare"
+  },
+  {
+    "id": "FYSH_OIL",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "GAMBLERS_BREW",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "GIGANTIFICATION_POTION",
+    "rarity": "Rare"
+  },
+  {
+    "id": "HEART_OF_IRON",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "LIQUID_BRONZE",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "LIQUID_MEMORIES",
+    "rarity": "Rare"
+  },
+  {
+    "id": "LUCKY_TONIC",
+    "rarity": "Rare"
+  },
+  {
+    "id": "MAZALETHS_GIFT",
+    "rarity": "Rare"
+  },
+  {
+    "id": "OROBIC_ACID",
+    "rarity": "Rare"
+  },
+  {
+    "id": "POTION_OF_BINDING",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "POWDERED_DEMISE",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "POWER_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "RADIANT_TINCTURE",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "REGEN_POTION",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "SHACKLING_POTION",
+    "rarity": "Rare"
+  },
+  {
+    "id": "SHIP_IN_A_BOTTLE",
+    "rarity": "Rare"
+  },
+  {
+    "id": "SKILL_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "SNECKO_OIL",
+    "rarity": "Rare"
+  },
+  {
+    "id": "SPEED_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "STABLE_SERUM",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "STRENGTH_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "SWIFT_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "TOUCH_OF_INSANITY",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "VULNERABLE_POTION",
+    "rarity": "Common"
+  },
+  {
+    "id": "WEAK_POTION",
+    "rarity": "Common"
+  }
+]

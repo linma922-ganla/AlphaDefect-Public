@@ -1,0 +1,922 @@
+{
+  "n": {
+    "train": 576,
+    "valid": 144,
+    "test": 288
+  },
+  "test_errors": {
+    "rmse": 7.17863894439917,
+    "mae": 4.889442676116465,
+    "rmse_arms": [
+      8.162312481476139,
+      6.0367515389344675
+    ]
+  },
+  "constant": {
+    "rmse": 7.448491402487886,
+    "mae": 5.3519362461419755,
+    "rmse_arms": [
+      8.582229230498022,
+      6.107813829927783
+    ]
+  },
+  "totals": {
+    "baseline": {
+      "n": 288,
+      "now": 70,
+      "used": 148,
+      "first_won": 278,
+      "hp": 9357,
+      "fairy_used": 15,
+      "eligible": 247,
+      "offered": 136,
+      "taken": 106,
+      "swapped": 12,
+      "skipped": 18,
+      "continued": 262,
+      "last_won": 253,
+      "last_hp": 7367,
+      "next_used": 129
+    },
+    "fixed3": {
+      "n": 288,
+      "now": 55,
+      "used": 174,
+      "first_won": 278,
+      "hp": 9557,
+      "fairy_used": 15,
+      "eligible": 247,
+      "offered": 136,
+      "taken": 116,
+      "swapped": 10,
+      "skipped": 10,
+      "continued": 262,
+      "last_won": 249,
+      "last_hp": 7454,
+      "next_used": 128
+    },
+    "no_refill": {
+      "n": 288,
+      "now": 51,
+      "used": 170,
+      "first_won": 278,
+      "hp": 9448,
+      "fairy_used": 15,
+      "eligible": 247,
+      "offered": 136,
+      "taken": 115,
+      "swapped": 9,
+      "skipped": 12,
+      "continued": 262,
+      "last_won": 250,
+      "last_hp": 7445,
+      "next_used": 131
+    },
+    "dynamic": {
+      "n": 288,
+      "now": 61,
+      "used": 178,
+      "first_won": 278,
+      "hp": 9495,
+      "fairy_used": 15,
+      "eligible": 247,
+      "offered": 136,
+      "taken": 119,
+      "swapped": 9,
+      "skipped": 8,
+      "continued": 262,
+      "last_won": 250,
+      "last_hp": 7485,
+      "next_used": 129
+    }
+  },
+  "comparison": {
+    "baseline": {
+      "first_won": {
+        "diff": 0,
+        "mean": 0.0,
+        "ci95": [
+          -0.006944444444444444,
+          0.006944444444444444
+        ],
+        "better": 1,
+        "worse": 1
+      },
+      "hp": {
+        "diff": 138,
+        "mean": 0.4791666666666667,
+        "ci95": [
+          0.06944444444444445,
+          0.8820312499999987
+        ],
+        "better": 33,
+        "worse": 15
+      },
+      "used": {
+        "diff": 30,
+        "mean": 0.10416666666666667,
+        "ci95": [
+          0.06944444444444445,
+          0.13541666666666666
+        ],
+        "better": 36,
+        "worse": 6
+      },
+      "last_won": {
+        "diff": -3,
+        "mean": -0.010416666666666666,
+        "ci95": [
+          -0.020833333333333332,
+          0.0
+        ],
+        "better": 0,
+        "worse": 3
+      },
+      "last_hp": {
+        "diff": 118,
+        "mean": 0.4097222222222222,
+        "ci95": [
+          0.0798611111111111,
+          0.7534722222222222
+        ],
+        "better": 27,
+        "worse": 17
+      },
+      "arm_changes": 101
+    },
+    "fixed3": {
+      "first_won": {
+        "diff": 0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      },
+      "hp": {
+        "diff": -62,
+        "mean": -0.2152777777777778,
+        "ci95": [
+          -0.5069444444444444,
+          0.03819444444444445
+        ],
+        "better": 9,
+        "worse": 8
+      },
+      "used": {
+        "diff": 4,
+        "mean": 0.013888888888888888,
+        "ci95": [
+          -0.006944444444444444,
+          0.03819444444444445
+        ],
+        "better": 10,
+        "worse": 6
+      },
+      "last_won": {
+        "diff": 1,
+        "mean": 0.003472222222222222,
+        "ci95": [
+          0.0,
+          0.010416666666666666
+        ],
+        "better": 1,
+        "worse": 0
+      },
+      "last_hp": {
+        "diff": 31,
+        "mean": 0.1076388888888889,
+        "ci95": [
+          -0.08680555555555555,
+          0.3229166666666667
+        ],
+        "better": 8,
+        "worse": 6
+      },
+      "arm_changes": 22
+    },
+    "no_refill": {
+      "first_won": {
+        "diff": 0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      },
+      "hp": {
+        "diff": 47,
+        "mean": 0.16319444444444445,
+        "ci95": [
+          0.052083333333333336,
+          0.2951388888888889
+        ],
+        "better": 10,
+        "worse": 0
+      },
+      "used": {
+        "diff": 8,
+        "mean": 0.027777777777777776,
+        "ci95": [
+          0.013888888888888888,
+          0.04513888888888889
+        ],
+        "better": 8,
+        "worse": 0
+      },
+      "last_won": {
+        "diff": 0,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      },
+      "last_hp": {
+        "diff": 40,
+        "mean": 0.1388888888888889,
+        "ci95": [
+          0.006944444444444444,
+          0.3020833333333333
+        ],
+        "better": 7,
+        "worse": 2
+      },
+      "arm_changes": 10
+    }
+  },
+  "cells": {
+    "1-monster": {
+      "price": 3.9422858087669894,
+      "relief_full": 2.15775605765452,
+      "baseline": {
+        "n": 32,
+        "now": 2,
+        "used": 6,
+        "first_won": 32,
+        "hp": 1449,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 15,
+        "swapped": 2,
+        "skipped": 3,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1006,
+        "next_used": 22
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 5,
+        "used": 10,
+        "first_won": 32,
+        "hp": 1479,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 16,
+        "swapped": 2,
+        "skipped": 2,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1027,
+        "next_used": 21
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 2,
+        "used": 7,
+        "first_won": 32,
+        "hp": 1452,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 15,
+        "swapped": 2,
+        "skipped": 3,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1014,
+        "next_used": 22
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 4,
+        "used": 9,
+        "first_won": 32,
+        "hp": 1470,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 16,
+        "swapped": 2,
+        "skipped": 2,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1015,
+        "next_used": 22
+      }
+    },
+    "1-elite": {
+      "price": 2.725823914471878,
+      "relief_full": 1.6916413847062817,
+      "baseline": {
+        "n": 32,
+        "now": 3,
+        "used": 14,
+        "first_won": 32,
+        "hp": 1106,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 14,
+        "swapped": 1,
+        "skipped": 5,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 761,
+        "next_used": 12
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 12,
+        "used": 22,
+        "first_won": 32,
+        "hp": 1151,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 16,
+        "swapped": 1,
+        "skipped": 3,
+        "continued": 32,
+        "last_won": 31,
+        "last_hp": 774,
+        "next_used": 10
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 14,
+        "used": 23,
+        "first_won": 32,
+        "hp": 1151,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 16,
+        "swapped": 1,
+        "skipped": 3,
+        "continued": 32,
+        "last_won": 31,
+        "last_hp": 774,
+        "next_used": 9
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 15,
+        "used": 24,
+        "first_won": 32,
+        "hp": 1154,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 20,
+        "taken": 17,
+        "swapped": 1,
+        "skipped": 2,
+        "continued": 32,
+        "last_won": 31,
+        "last_hp": 774,
+        "next_used": 9
+      }
+    },
+    "1-boss": {
+      "price": 3.1225194184097322,
+      "relief_full": 1.42835692568712,
+      "baseline": {
+        "n": 32,
+        "now": 3,
+        "used": 5,
+        "first_won": 32,
+        "hp": 983,
+        "fairy_used": 1,
+        "eligible": 32,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1646,
+        "next_used": 11
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 2,
+        "used": 7,
+        "first_won": 32,
+        "hp": 1022,
+        "fairy_used": 1,
+        "eligible": 32,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1652,
+        "next_used": 11
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 1,
+        "used": 6,
+        "first_won": 32,
+        "hp": 957,
+        "fairy_used": 1,
+        "eligible": 32,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1640,
+        "next_used": 11
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 2,
+        "used": 7,
+        "first_won": 32,
+        "hp": 961,
+        "fairy_used": 1,
+        "eligible": 32,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1641,
+        "next_used": 11
+      }
+    },
+    "2-monster": {
+      "price": 3.365016739748264,
+      "relief_full": 1.819505734153509,
+      "baseline": {
+        "n": 32,
+        "now": 5,
+        "used": 17,
+        "first_won": 32,
+        "hp": 1317,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 13,
+        "taken": 9,
+        "swapped": 1,
+        "skipped": 3,
+        "continued": 32,
+        "last_won": 28,
+        "last_hp": 699,
+        "next_used": 10
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 14,
+        "used": 27,
+        "first_won": 32,
+        "hp": 1392,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 13,
+        "taken": 13,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 32,
+        "last_won": 27,
+        "last_hp": 713,
+        "next_used": 9
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 10,
+        "used": 25,
+        "first_won": 32,
+        "hp": 1368,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 13,
+        "taken": 11,
+        "swapped": 0,
+        "skipped": 2,
+        "continued": 32,
+        "last_won": 28,
+        "last_hp": 731,
+        "next_used": 11
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 12,
+        "used": 27,
+        "first_won": 32,
+        "hp": 1380,
+        "fairy_used": 0,
+        "eligible": 32,
+        "offered": 13,
+        "taken": 12,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 28,
+        "last_hp": 748,
+        "next_used": 10
+      }
+    },
+    "2-elite": {
+      "price": 2.2895464669921664,
+      "relief_full": 1.3220173190259146,
+      "baseline": {
+        "n": 32,
+        "now": 16,
+        "used": 21,
+        "first_won": 30,
+        "hp": 1080,
+        "fairy_used": 0,
+        "eligible": 30,
+        "offered": 14,
+        "taken": 10,
+        "swapped": 2,
+        "skipped": 2,
+        "continued": 30,
+        "last_won": 27,
+        "last_hp": 584,
+        "next_used": 15
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 6,
+        "used": 20,
+        "first_won": 30,
+        "hp": 1067,
+        "fairy_used": 0,
+        "eligible": 30,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 30,
+        "last_won": 27,
+        "last_hp": 609,
+        "next_used": 17
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 6,
+        "used": 19,
+        "first_won": 30,
+        "hp": 1063,
+        "fairy_used": 0,
+        "eligible": 30,
+        "offered": 14,
+        "taken": 11,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 30,
+        "last_won": 27,
+        "last_hp": 605,
+        "next_used": 18
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 9,
+        "used": 21,
+        "first_won": 30,
+        "hp": 1071,
+        "fairy_used": 0,
+        "eligible": 30,
+        "offered": 14,
+        "taken": 12,
+        "swapped": 2,
+        "skipped": 0,
+        "continued": 30,
+        "last_won": 27,
+        "last_hp": 605,
+        "next_used": 17
+      }
+    },
+    "2-boss": {
+      "price": 3.1203933301760376,
+      "relief_full": 1.4206697623145428,
+      "baseline": {
+        "n": 32,
+        "now": 7,
+        "used": 14,
+        "first_won": 32,
+        "hp": 990,
+        "fairy_used": 2,
+        "eligible": 32,
+        "offered": 18,
+        "taken": 14,
+        "swapped": 3,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1458,
+        "next_used": 20
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 1,
+        "used": 13,
+        "first_won": 32,
+        "hp": 968,
+        "fairy_used": 2,
+        "eligible": 32,
+        "offered": 18,
+        "taken": 14,
+        "swapped": 3,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1479,
+        "next_used": 22
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 2,
+        "used": 14,
+        "first_won": 32,
+        "hp": 979,
+        "fairy_used": 2,
+        "eligible": 32,
+        "offered": 18,
+        "taken": 15,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1481,
+        "next_used": 22
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 2,
+        "used": 14,
+        "first_won": 32,
+        "hp": 979,
+        "fairy_used": 2,
+        "eligible": 32,
+        "offered": 18,
+        "taken": 15,
+        "swapped": 2,
+        "skipped": 1,
+        "continued": 32,
+        "last_won": 32,
+        "last_hp": 1481,
+        "next_used": 22
+      }
+    },
+    "3-monster": {
+      "price": 3.0260527762123735,
+      "relief_full": 1.5317066833096684,
+      "baseline": {
+        "n": 32,
+        "now": 12,
+        "used": 24,
+        "first_won": 31,
+        "hp": 1016,
+        "fairy_used": 3,
+        "eligible": 31,
+        "offered": 18,
+        "taken": 17,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 31,
+        "last_won": 24,
+        "last_hp": 449,
+        "next_used": 19
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 5,
+        "used": 25,
+        "first_won": 30,
+        "hp": 999,
+        "fairy_used": 3,
+        "eligible": 30,
+        "offered": 17,
+        "taken": 16,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 30,
+        "last_won": 22,
+        "last_hp": 436,
+        "next_used": 18
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 5,
+        "used": 25,
+        "first_won": 30,
+        "hp": 999,
+        "fairy_used": 3,
+        "eligible": 30,
+        "offered": 17,
+        "taken": 16,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 30,
+        "last_won": 22,
+        "last_hp": 436,
+        "next_used": 18
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 5,
+        "used": 25,
+        "first_won": 30,
+        "hp": 999,
+        "fairy_used": 3,
+        "eligible": 30,
+        "offered": 17,
+        "taken": 16,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 30,
+        "last_won": 22,
+        "last_hp": 436,
+        "next_used": 18
+      }
+    },
+    "3-elite": {
+      "price": 3.164399765009751,
+      "relief_full": 2.029744286701969,
+      "baseline": {
+        "n": 32,
+        "now": 10,
+        "used": 25,
+        "first_won": 26,
+        "hp": 661,
+        "fairy_used": 6,
+        "eligible": 26,
+        "offered": 19,
+        "taken": 16,
+        "swapped": 1,
+        "skipped": 2,
+        "continued": 26,
+        "last_won": 20,
+        "last_hp": 291,
+        "next_used": 19
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 4,
+        "used": 27,
+        "first_won": 27,
+        "hp": 708,
+        "fairy_used": 6,
+        "eligible": 27,
+        "offered": 20,
+        "taken": 19,
+        "swapped": 0,
+        "skipped": 1,
+        "continued": 27,
+        "last_won": 20,
+        "last_hp": 275,
+        "next_used": 19
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 5,
+        "used": 28,
+        "first_won": 27,
+        "hp": 708,
+        "fairy_used": 6,
+        "eligible": 27,
+        "offered": 20,
+        "taken": 20,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 27,
+        "last_won": 20,
+        "last_hp": 275,
+        "next_used": 19
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 6,
+        "used": 28,
+        "first_won": 27,
+        "hp": 710,
+        "fairy_used": 6,
+        "eligible": 27,
+        "offered": 20,
+        "taken": 20,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 27,
+        "last_won": 20,
+        "last_hp": 296,
+        "next_used": 19
+      }
+    },
+    "3-boss": {
+      "price": 2.3885718619441514,
+      "relief_full": 0.0,
+      "baseline": {
+        "n": 32,
+        "now": 12,
+        "used": 22,
+        "first_won": 31,
+        "hp": 755,
+        "fairy_used": 3,
+        "eligible": 0,
+        "offered": 0,
+        "taken": 0,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 15,
+        "last_won": 26,
+        "last_hp": 473,
+        "next_used": 1
+      },
+      "fixed3": {
+        "n": 32,
+        "now": 6,
+        "used": 23,
+        "first_won": 31,
+        "hp": 771,
+        "fairy_used": 3,
+        "eligible": 0,
+        "offered": 0,
+        "taken": 0,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 15,
+        "last_won": 26,
+        "last_hp": 489,
+        "next_used": 1
+      },
+      "no_refill": {
+        "n": 32,
+        "now": 6,
+        "used": 23,
+        "first_won": 31,
+        "hp": 771,
+        "fairy_used": 3,
+        "eligible": 0,
+        "offered": 0,
+        "taken": 0,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 15,
+        "last_won": 26,
+        "last_hp": 489,
+        "next_used": 1
+      },
+      "dynamic": {
+        "n": 32,
+        "now": 6,
+        "used": 23,
+        "first_won": 31,
+        "hp": 771,
+        "fairy_used": 3,
+        "eligible": 0,
+        "offered": 0,
+        "taken": 0,
+        "swapped": 0,
+        "skipped": 0,
+        "continued": 15,
+        "last_won": 26,
+        "last_hp": 489,
+        "next_used": 1
+      }
+    }
+  },
+  "distinct_worlds": 284,
+  "ready": 288,
+  "reward_draws": {
+    "expected": 140.0,
+    "sampled": 144
+  },
+  "refill_changed": [
+    "PVE00030",
+    "PVE00043",
+    "PVE00047",
+    "PVE00131",
+    "PVE00146",
+    "PVE00177",
+    "PVE00304",
+    "PVE00306",
+    "PVE00313",
+    "PVE00324"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "case": {
+    "seed": "POTIONDEMO01",
+    "act": 2,
+    "room": "elite",
+    "second": false,
+    "hp": 45,
+    "potions": [
+      "BLOCK_POTION",
+      "FAIRY_IN_A_BOTTLE"
+    ],
+    "odds": 0.4,
+    "index": 0,
+    "variant": 0
+  },
+  "mode": "dynamic",
+  "price": {
+    "retain": 3.263852206070509,
+    "relief": 1.3849666384014148,
+    "cost": 1.8788855676690943,
+    "probability": 0.525
+  },
+  "point": {
+    "foes": [
+      "MONSTER.DECIMILLIPEDE_SEGMENT_FRONT",
+      "MONSTER.DECIMILLIPEDE_SEGMENT_MIDDLE",
+      "MONSTER.DECIMILLIPEDE_SEGMENT_BACK"
+    ],
+    "prefix": [
+      0,
+      4,
+      3
+    ],
+    "base": 0,
+    "use": 0,
+    "defer": 1,
+    "turn": 1,
+    "hp": 45,
+    "floor": 24,
+    "target": 1,
+    "margin": 2.11331,
+    "loss": 19.0,
+    "block": 12.0
+  },
+  "probes": [
+    {
+      "U": {
+        "won": true,
+        "hp": 24,
+        "used": 1,
+        "inv": [
+          "FAIRY_IN_A_BOTTLE"
+        ],
+        "steps": 22
+      },
+      "D": {
+        "won": true,
+        "hp": 24,
+        "used": 1,
+        "inv": [
+          "FAIRY_IN_A_BOTTLE"
+        ],
+        "steps": 22
+      },
+      "B": {
+        "won": true,
+        "hp": 12,
+        "used": 0,
+        "inv": [
+          "BLOCK_POTION",
+          "FAIRY_IN_A_BOTTLE"
+        ],
+        "steps": 21
+      }
+    },
+    {
+      "U": {
+        "won": true,
+        "hp": 9,
+        "used": 1,
+        "inv": [
+          "FAIRY_IN_A_BOTTLE"
+        ],
+        "steps": 26
+      },
+      "D": {
+        "won": true,
+        "hp": 9,
+        "used": 1,
+        "inv": [
+          "FAIRY_IN_A_BOTTLE"
+        ],
+        "steps": 26
+      },
+      "B": {
+        "won": true,
+        "hp": 22,
+        "used": 0,
+        "inv": [
+          "BLOCK_POTION"
+        ],
+        "steps": 25
+      }
+    }
+  ],
+  "scores": {
+    "U": [
+      2,
+      40.46983568
+    ],
+    "D": [
+      2,
+      40.46983568
+    ],
+    "B": [
+      2,
+      33.82864328
+    ]
+  },
+  "arm": "D",
+  "first": {
+    "won": true,
+    "hp": 11,
+    "used": 0,
+    "inv": [
+      "BLOCK_POTION",
+      "FAIRY_IN_A_BOTTLE"
+    ],
+    "steps": 21
+  },
+  "offer": {
+    "eligible": true,
+    "offer": null,
+    "odds": 0.5
+  },
+  "event": "none",
+  "follow": {
+    "seed": "NPOTIONDEMO01",
+    "act": 2,
+    "room": "boss",
+    "second": false,
+    "hp": 11,
+    "potions": [
+      "BLOCK_POTION",
+      "FAIRY_IN_A_BOTTLE"
+    ],
+    "odds": 0.5,
+    "index": 0,
+    "variant": 0
+  },
+  "last": {
+    "won": true,
+    "hp": 22,
+    "used": 1,
+    "inv": [],
+    "steps": 43
+  }
+}
