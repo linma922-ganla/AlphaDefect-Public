@@ -24,6 +24,26 @@ public sealed class ObsAdapter : IObsEncoder
         _steps0 = root.Header[13] - s.Steps;
     }
 
+    /// <summary>配对实验：A10 故障机器人，跳过先古之民，固定走第一排最左侧普通战。仅开战前添加一瓶药。</summary>
+    internal Session StartPotionTrial(string seed, string potion)
+    {
+        const int ascension = 10;
+        var run = new Sts2Sim.Core.Runs.RunState(seed, ascension);
+        var player = Sts2Sim.Core.Entities.Players.Player.CreateForNewRun(
+            ModelDb.Character<Sts2Sim.Core.Models.Characters.Defect>(), run);
+        run.AddPlayer(player);
+        player.AddPotionInternal(ModelDb.GetById<PotionModel>(new ModelId("POTION", potion)));
+        var start = run.Map.StartingMapPoint;
+        run.AddVisitedMapCoord(start.coord);
+        var target = start.Children.OrderBy(p => p.coord.col).First();
+        if (target.PointType != Sts2Sim.Core.Map.MapPointType.Monster)
+            throw new InvalidOperationException("首战必须是普通战");
+        var s = Session.Start(run, target, "monster");
+        _run.Root = new RootContext(run, ascension);
+        _steps0 = 0;
+        return s;
+    }
+
     public byte[] Encode(Session s) => Build(s).Serialize();
 
     public Observation Build(Session s)

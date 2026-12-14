@@ -19,7 +19,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 from . import features as _features
-from .content import content_table, legacy_content_names, remap_columns
+from .content import CATALOG_VERSION, content_table, legacy_content_names, remap_columns
 from sts2env.protocol import TokenKind, Zone
 
 from .features import N_POOLS
@@ -126,7 +126,7 @@ def packed_meta(core_idx: np.ndarray, core_mask: np.ndarray) -> dict:
 
 
 class PolicyValueNet(nn.Module):
-    def __init__(self, cfg: ModelConfig):
+    def __init__(self, cfg: ModelConfig, *, catalog_version: str = CATALOG_VERSION):
         super().__init__()
         self.cfg = cfg
         d = cfg.d
@@ -170,7 +170,7 @@ class PolicyValueNet(nn.Module):
         self.cand_feat_x = nn.Linear(4, d, bias=False)
         nn.init.zeros_(self.feat_x.weight); nn.init.zeros_(self.cand_feat_x.weight)
         # 内容先验（content.py）：每个词表 ID 一行固定的静态属性特征，经清零初始化的线性映射加到记录的 ID 和附加 ID 上
-        names, table = content_table(cfg.vocab_size, enchant=cfg.content_enchant, upgrade=cfg.content_upgrade)
+        names, table = content_table(cfg.vocab_size, version=catalog_version, enchant=cfg.content_enchant, upgrade=cfg.content_upgrade)
         self.content_names = tuple(names)       # 特征名：随检查点保存（content_names），换游戏版本时按名字对齐 content_proj 的列（content.remap_columns）
         self.register_buffer("content_table", torch.from_numpy(table), persistent=False)
         self.content_proj = nn.Linear(len(names), d, bias=False)

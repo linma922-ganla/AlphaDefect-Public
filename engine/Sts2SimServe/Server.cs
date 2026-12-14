@@ -48,6 +48,14 @@ public static class Server
                 if (op == "close") break;
                 switch (op)
                 {
+#if WITH_OBS
+                    // 独立配对实验，不依赖游戏存档。正常 reset / transplant 路径不变。
+                    case "potion_trial" when Encoder is ObsAdapter adapter:
+                        s = null;
+                        s = adapter.StartPotionTrial(req.GetProperty("seed").GetString()!, req.GetProperty("potion").GetString()!);
+                        reply = Encoder.Encode(s);
+                        break;
+#endif
                     case "reset":
                     {
                         string mode = req.TryGetProperty("mode", out var m) ? m.GetString()! : "transplant";

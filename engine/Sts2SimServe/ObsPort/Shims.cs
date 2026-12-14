@@ -30,6 +30,24 @@ public sealed class RootContext
     public readonly int GlobalAux;
     public readonly List<(int[] ti, float[] tf, float[] tp)> Pool = new();
 
+    // 首战实验没有来自游戏的根帧。只取本局已知字段，路线、出怪池、特权信息留空。
+    internal RootContext(RunState run, int ascension)
+    {
+        Header = new int[Frame.HeaderInts];
+        Header[0] = 19;
+        Header[6] = run.CurrentActIndex;
+        Header[16] = Vocab.Id("ENCOUNTER." + run.CurrentActBossEncounter!.IdEntry);
+        Header[25] = 1;
+        Header[29] = 75;
+        GlobalAux = Vocab.Id("ACT." + run.Act.GetType().Name.ToUpperInvariant());
+        GlobalF[2] = ascension;
+        var odds = run.Odds.UnknownMapPoint;
+        GlobalF[16] = Math.Max(0, odds.MonsterOdds);
+        GlobalF[17] = Math.Max(0, odds.TreasureOdds);
+        GlobalF[18] = Math.Max(0, odds.ShopOdds);
+        GlobalF[19] = run.Players[0].Odds.PotionReward.CurrentValue;
+    }
+
     public RootContext(Frame f)
     {
         Header = (int[])f.Header.Clone();

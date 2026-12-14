@@ -82,6 +82,11 @@ public sealed class Session : IRunDecisionSource
         var snap = NativeSave.ToSnapshot(save, nextRoomId, col, row, room);
         var run = RunTransplantImporter.Import(snap);
         var target = run.Map.GetPoint(col, row) ?? throw new InvalidOperationException($"sts2-sim 地图上没有格子 ({col},{row})");
+        return Start(run, target, room);
+    }
+
+    internal static Session Start(RunState run, MapPoint target, string room)
+    {
         var s = new Session(run, room);
         // 进房间、开战斗由 RunDriver 做；它第一次要战斗决策时交给自己的驱动循环（ChooseCombatActionAsync）
         Task driver = null!;

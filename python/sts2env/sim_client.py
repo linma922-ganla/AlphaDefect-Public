@@ -15,6 +15,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import shutil
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -43,8 +44,9 @@ class SimClient:
         if tables and not vocab:
             raise ValueError("用移植版观测编码器时词表与 sim_tables.json 都要给")
         self._proc = _Process.__new__(_Process)     # 只借它的读写；命令行多一个词表参数，自己拉起
-        env = dict(os.environ, DOTNET_ROOT=str(DOTNET.parent), DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_TieredPGO="1")
-        self._proc.p = subprocess.Popen([str(DOTNET), str(self.dll), "serve"] + ([str(vocab)] if vocab else []) + ([str(tables)] if tables else []),
+        dotnet = DOTNET if DOTNET.exists() else Path(shutil.which("dotnet") or DOTNET).resolve()
+        env = dict(os.environ, DOTNET_ROOT=str(dotnet.parent), DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_TieredPGO="1")
+        self._proc.p = subprocess.Popen([str(dotnet), str(self.dll), "serve"] + ([str(vocab)] if vocab else []) + ([str(tables)] if tables else []),
                                         stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=log, env=env, bufsize=0)
         self.inflight = 0          # 已发出、还没读的请求数
         self.last_raw: bytes | None = None
@@ -85,6 +87,10 @@ class SimClient:
 
     # ---- 协议
 
+    def potion_trial(self, seed: str, potion: str) -> Obs:
+        """A10 故障机器人第一场普通战，开局添加指定的一瓶药。需要 WithObs 版服务。"""
+        return self._frame({"op": "potion_trial", "seed": seed, "potion": potion})
+
     def reset_transplant(self, save: dict, next_room_id: int, target: tuple[int, int] | list[int], room: str,
                          root_frame: bytes | None = None) -> Obs:
         """真实引擎在选路决策时的整局存档（Sts2Headless 的 save 操作）→ 导入 sts2-sim，进 target（[列, 行]）这一格的战斗。
@@ -119,7 +125,8 @@ class SimClient:
             self.drain()
         except Exception:
             pass
-        self._proc.close()
+        with self._proc.p:  # 等进程退出并关闭两端管道，批量实验不积累句柄
+            self._proc.close()
 
     def __enter__(self): return self
     def __exit__(self, *exc): self.close()
