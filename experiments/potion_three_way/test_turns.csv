@@ -1,0 +1,73 @@
+seed,ppo,dynamic,cards
+V3E00000,[],[],[]
+V3E00001,"[[6, 0, ""FIRE_POTION"", 19, 13]]","[[4, 0, ""FIRE_POTION"", 9, 2]]","[[1, 0, ""FIRE_POTION"", 1, 2]]"
+V3E00002,[],[],[]
+V3E00003,[],[],"[[1, 1, ""ENERGY_POTION"", 3, 1]]"
+V3E00004,"[[1, 3, ""FOCUS_POTION"", 0, 1]]",[],"[[1, 1, ""SWIFT_POTION"", 0, 1]]"
+V3E00005,[],"[[1, 0, ""STRENGTH_POTION"", 0, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1]]"
+V3E00006,"[[1, 0, ""FOCUS_POTION"", 0, 1]]",[],[]
+V3E00007,"[[1, 0, ""DEXTERITY_POTION"", 1, 1], [1, 1, ""BLOCK_POTION"", 4, 1]]","[[1, 1, ""BLOCK_POTION"", 3, 1]]","[[1, 1, ""BLOCK_POTION"", 1, 1]]"
+V3E00008,"[[1, 0, ""BLOCK_POTION"", 1, 1]]","[[1, 0, ""BLOCK_POTION"", 3, 1]]","[[1, 0, ""BLOCK_POTION"", 1, 1]]"
+V3E00010,[],[],"[[1, 1, ""FIRE_POTION"", 3, 2]]"
+V3E00011,"[[1, 3, ""STRENGTH_POTION"", 0, 1], [7, 1, ""EXPLOSIVE_AMPOULE"", 22, -1]]","[[1, 3, ""STRENGTH_POTION"", 0, 1]]","[[1, 3, ""STRENGTH_POTION"", 0, 1], [2, 1, ""EXPLOSIVE_AMPOULE"", 5, -1]]"
+V3E00012,"[[11, 2, ""STRENGTH_POTION"", 38, 1]]","[[1, 2, ""STRENGTH_POTION"", 0, 1], [1, 0, ""ENERGY_POTION"", 3, 1]]","[[1, 2, ""STRENGTH_POTION"", 0, 1], [1, 0, ""ENERGY_POTION"", 3, 1]]"
+V3E00013,[],[],[]
+V3E00014,"[[1, 1, ""DEXTERITY_POTION"", 2, 1], [1, 0, ""STRENGTH_POTION"", 3, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 1, ""DEXTERITY_POTION"", 1, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 1, ""DEXTERITY_POTION"", 1, 1], [1, 3, ""BLOCK_POTION"", 4, 1]]"
+V3E00015,"[[1, 0, ""FOCUS_POTION"", 0, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1]]"
+V3E00016,"[[1, 0, ""DEXTERITY_POTION"", 0, 1]]",[],[]
+V3E00017,"[[1, 3, ""BLOCK_POTION"", 2, 1]]","[[1, 0, ""BLOCK_POTION"", 2, 1]]","[[1, 0, ""BLOCK_POTION"", 1, 1], [1, 3, ""BLOCK_POTION"", 3, 1]]"
+V3E00018,"[[7, 1, ""FIRE_POTION"", 19, 6]]",[],"[[3, 1, ""FIRE_POTION"", 6, 4]]"
+V3E00020,[],[],[]
+V3E00021,"[[2, 1, ""DEXTERITY_POTION"", 3, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1], [1, 0, ""ENERGY_POTION"", 3, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1], [2, 0, ""ENERGY_POTION"", 7, 1]]"
+V3E00022,[],[],[]
+V3E00023,"[[1, 0, ""STRENGTH_POTION"", 0, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 2, ""FOCUS_POTION"", 1, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 2, ""FOCUS_POTION"", 1, 1]]"
+V3E00024,"[[1, 0, ""FOCUS_POTION"", 0, 1], [3, 3, ""FOCUS_POTION"", 8, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1], [1, 3, ""FOCUS_POTION"", 1, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1], [1, 3, ""FOCUS_POTION"", 1, 1]]"
+V3E00025,"[[1, 1, ""DEXTERITY_POTION"", 0, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00026,"[[1, 3, ""DEXTERITY_POTION"", 0, 1]]",[],[]
+V3E00027,"[[1, 0, ""FIRE_POTION"", 1, 12], [1, 1, ""ENERGY_POTION"", 4, 1]]","[[5, 0, ""FIRE_POTION"", 14, 16]]","[[1, 1, ""ENERGY_POTION"", 1, 1], [1, 0, ""FIRE_POTION"", 6, 13]]"
+V3E00028,"[[10, 1, ""EXPLOSIVE_AMPOULE"", 30, -1], [10, 0, ""EXPLOSIVE_AMPOULE"", 31, -1]]",[],"[[3, 1, ""EXPLOSIVE_AMPOULE"", 8, -1]]"
+V3E00030,[],"[[1, 2, ""STRENGTH_POTION"", 0, 1]]","[[1, 2, ""STRENGTH_POTION"", 0, 1], [1, 0, ""ENERGY_POTION"", 2, 1]]"
+V3E00031,[],[],[]
+V3E00032,[],"[[1, 1, ""STRENGTH_POTION"", 0, 1]]","[[1, 1, ""STRENGTH_POTION"", 0, 1]]"
+V3E00033,[],[],[]
+V3E00034,[],"[[1, 0, ""DEXTERITY_POTION"", 0, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00035,"[[3, 1, ""BLOCK_POTION"", 8, 1]]",[],"[[3, 1, ""BLOCK_POTION"", 6, 1]]"
+V3E00036,"[[3, 0, ""FIRE_POTION"", 6, 6], [4, 3, ""SWIFT_POTION"", 11, 1], [4, 1, ""BLOCK_POTION"", 14, 1]]","[[3, 0, ""FIRE_POTION"", 5, 13], [3, 3, ""SWIFT_POTION"", 6, 1]]","[[2, 0, ""FIRE_POTION"", 4, 6]]"
+V3E00037,[],[],[]
+V3E00038,"[[1, 2, ""DEXTERITY_POTION"", 0, 1], [2, 0, ""ENERGY_POTION"", 7, 1]]","[[1, 2, ""DEXTERITY_POTION"", 0, 1], [2, 0, ""ENERGY_POTION"", 7, 1]]","[[1, 2, ""DEXTERITY_POTION"", 0, 1], [2, 0, ""ENERGY_POTION"", 7, 1]]"
+V3E00040,[],[],[]
+V3E00041,"[[7, 1, ""EXPLOSIVE_AMPOULE"", 22, -1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 1, ""EXPLOSIVE_AMPOULE"", 3, -1]]"
+V3E00042,[],[],[]
+V3E00043,[],"[[2, 0, ""DEXTERITY_POTION"", 3, 1]]","[[1, 1, ""FIRE_POTION"", 1, 3], [1, 0, ""DEXTERITY_POTION"", 2, 1], [1, 3, ""EXPLOSIVE_AMPOULE"", 3, -1]]"
+V3E00044,"[[1, 0, ""BLOCK_POTION"", 3, 1]]","[[1, 0, ""BLOCK_POTION"", 3, 1]]","[[1, 0, ""BLOCK_POTION"", 1, 1]]"
+V3E00045,"[[2, 2, ""DEXTERITY_POTION"", 4, 1]]","[[1, 2, ""DEXTERITY_POTION"", 0, 1]]","[[1, 2, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00046,[],[],[]
+V3E00047,"[[1, 1, ""ENERGY_POTION"", 1, 1]]","[[1, 1, ""ENERGY_POTION"", 1, 1]]","[[1, 1, ""ENERGY_POTION"", 1, 1]]"
+V3E00048,"[[1, 1, ""SWIFT_POTION"", 0, 1]]","[[7, 3, ""FIRE_POTION"", 20, 16]]","[[1, 3, ""FIRE_POTION"", 2, 3]]"
+V3E00050,"[[1, 0, ""STRENGTH_POTION"", 0, 1], [3, 3, ""BLOCK_POTION"", 11, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1]]"
+V3E00051,[],[],[]
+V3E00052,"[[1, 2, ""FOCUS_POTION"", 0, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00053,"[[3, 3, ""BLOCK_POTION"", 11, 1]]","[[3, 3, ""BLOCK_POTION"", 11, 1]]","[[3, 3, ""BLOCK_POTION"", 9, 1]]"
+V3E00054,"[[2, 1, ""FIRE_POTION"", 4, 10]]","[[1, 1, ""FIRE_POTION"", 0, 14]]","[[1, 1, ""FIRE_POTION"", 3, 9]]"
+V3E00055,"[[3, 3, ""BLOCK_POTION"", 9, 1]]",[],[]
+V3E00056,"[[1, 0, ""ENERGY_POTION"", 1, 1], [3, 1, ""SWIFT_POTION"", 11, 1]]","[[1, 0, ""ENERGY_POTION"", 2, 1]]","[[1, 1, ""SWIFT_POTION"", 0, 1], [1, 0, ""ENERGY_POTION"", 1, 1]]"
+V3E00057,"[[3, 1, ""SWIFT_POTION"", 8, 1], [3, 0, ""SWIFT_POTION"", 9, 1]]",[],"[[1, 1, ""SWIFT_POTION"", 0, 1], [2, 0, ""SWIFT_POTION"", 6, 1]]"
+V3E00058,"[[1, 0, ""STRENGTH_POTION"", 1, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 3, ""BLOCK_POTION"", 2, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 3, ""BLOCK_POTION"", 2, 1], [2, 1, ""EXPLOSIVE_AMPOULE"", 6, -1]]"
+V3E00060,[],[],[]
+V3E00061,"[[1, 1, ""DEXTERITY_POTION"", 0, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1]]","[[1, 1, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00062,[],[],"[[1, 3, ""FIRE_POTION"", 2, 3]]"
+V3E00063,[],"[[1, 0, ""FIRE_POTION"", 0, 2]]","[[1, 0, ""FIRE_POTION"", 2, 8]]"
+V3E00064,"[[3, 1, ""EXPLOSIVE_AMPOULE"", 7, -1], [7, 0, ""EXPLOSIVE_AMPOULE"", 21, -1]]",[],"[[1, 1, ""EXPLOSIVE_AMPOULE"", 2, -1], [3, 0, ""EXPLOSIVE_AMPOULE"", 8, -1]]"
+V3E00065,"[[9, 1, ""EXPLOSIVE_AMPOULE"", 24, -1]]","[[1, 0, ""ENERGY_POTION"", 1, 1]]","[[1, 0, ""ENERGY_POTION"", 1, 1]]"
+V3E00066,[],[],[]
+V3E00067,"[[2, 0, ""STRENGTH_POTION"", 5, 1], [3, 2, ""FIRE_POTION"", 11, 6]]","[[1, 0, ""STRENGTH_POTION"", 0, 1]]","[[1, 0, ""STRENGTH_POTION"", 0, 1], [1, 2, ""FIRE_POTION"", 3, 4]]"
+V3E00068,"[[1, 0, ""FOCUS_POTION"", 0, 1], [1, 3, ""FOCUS_POTION"", 1, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1]]","[[1, 0, ""FOCUS_POTION"", 0, 1]]"
+V3E00070,[],"[[1, 0, ""DEXTERITY_POTION"", 0, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]"
+V3E00071,"[[1, 0, ""BLOCK_POTION"", 0, 1]]","[[1, 0, ""BLOCK_POTION"", 2, 1]]","[[1, 0, ""BLOCK_POTION"", 0, 1], [3, 1, ""BLOCK_POTION"", 7, 1]]"
+V3E00072,[],[],[]
+V3E00073,"[[8, 0, ""EXPLOSIVE_AMPOULE"", 28, -1]]","[[7, 0, ""EXPLOSIVE_AMPOULE"", 22, -1]]","[[2, 0, ""EXPLOSIVE_AMPOULE"", 3, -1]]"
+V3E00074,"[[1, 0, ""ENERGY_POTION"", 2, 1], [4, 2, ""BLOCK_POTION"", 15, 1]]","[[1, 0, ""ENERGY_POTION"", 2, 1]]","[[1, 0, ""ENERGY_POTION"", 2, 1]]"
+V3E00075,"[[1, 0, ""SWIFT_POTION"", 0, 1]]",[],"[[1, 3, ""SWIFT_POTION"", 0, 1]]"
+V3E00076,"[[1, 1, ""STRENGTH_POTION"", 0, 1]]","[[1, 1, ""STRENGTH_POTION"", 0, 1]]","[[1, 1, ""STRENGTH_POTION"", 0, 1]]"
+V3E00077,"[[1, 1, ""FOCUS_POTION"", 0, 1], [8, 3, ""EXPLOSIVE_AMPOULE"", 24, -1]]","[[1, 1, ""FOCUS_POTION"", 0, 1]]","[[1, 1, ""FOCUS_POTION"", 0, 1]]"
+V3E00078,"[[1, 0, ""DEXTERITY_POTION"", 1, 1], [2, 1, ""STRENGTH_POTION"", 5, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]","[[1, 0, ""DEXTERITY_POTION"", 0, 1]]"

@@ -1,0 +1,215 @@
+{
+  "model_sha": "a1ce4f4e6f868a499b0b3a87afbc6a5424daaeb64c997d64c1cfac22bea8f8d5",
+  "worlds": 2,
+  "replans": 2,
+  "overall": {
+    "dynamic": {
+      "n": 72,
+      "first": 65,
+      "used": 46,
+      "survived": 60,
+      "hp": 1740,
+      "mean_hp": 24.166666666666668,
+      "gained": 1,
+      "lost": 3
+    },
+    "timed": {
+      "n": 72,
+      "first": 65,
+      "used": 35,
+      "survived": 60,
+      "hp": 1740,
+      "mean_hp": 24.166666666666668,
+      "gained": 1,
+      "lost": 3
+    },
+    "plan": {
+      "n": 72,
+      "first": 65,
+      "used": 48,
+      "survived": 59,
+      "hp": 1699,
+      "mean_hp": 23.59722222222222,
+      "gained": 1,
+      "lost": 4
+    },
+    "hold": {
+      "n": 72,
+      "first": 64,
+      "used": 0,
+      "survived": 60,
+      "hp": 1706,
+      "mean_hp": 23.694444444444443,
+      "gained": 1,
+      "lost": 3
+    },
+    "ppo": {
+      "n": 72,
+      "first": 66,
+      "used": 65,
+      "survived": 62,
+      "hp": 1762,
+      "mean_hp": 24.47222222222222,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "by_capacity": {
+    "2": {
+      "dynamic": {
+        "n": 35,
+        "first": 30,
+        "used": 17,
+        "survived": 27,
+        "hp": 710,
+        "mean_hp": 20.285714285714285,
+        "gained": 0,
+        "lost": 1
+      },
+      "timed": {
+        "n": 35,
+        "first": 30,
+        "used": 13,
+        "survived": 27,
+        "hp": 703,
+        "mean_hp": 20.085714285714285,
+        "gained": 0,
+        "lost": 1
+      },
+      "plan": {
+        "n": 35,
+        "first": 30,
+        "used": 19,
+        "survived": 27,
+        "hp": 668,
+        "mean_hp": 19.085714285714285,
+        "gained": 0,
+        "lost": 1
+      },
+      "hold": {
+        "n": 35,
+        "first": 29,
+        "used": 0,
+        "survived": 26,
+        "hp": 714,
+        "mean_hp": 20.4,
+        "gained": 0,
+        "lost": 2
+      },
+      "ppo": {
+        "n": 35,
+        "first": 31,
+        "used": 26,
+        "survived": 28,
+        "hp": 754,
+        "mean_hp": 21.542857142857144,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "3": {
+      "dynamic": {
+        "n": 9,
+        "first": 7,
+        "used": 11,
+        "survived": 6,
+        "hp": 222,
+        "mean_hp": 24.666666666666668,
+        "gained": 0,
+        "lost": 1
+      },
+      "timed": {
+        "n": 9,
+        "first": 7,
+        "used": 7,
+        "survived": 6,
+        "hp": 232,
+        "mean_hp": 25.77777777777778,
+        "gained": 0,
+        "lost": 1
+      },
+      "plan": {
+        "n": 9,
+        "first": 7,
+        "used": 8,
+        "survived": 6,
+        "hp": 240,
+        "mean_hp": 26.666666666666668,
+        "gained": 0,
+        "lost": 1
+      },
+      "hold": {
+        "n": 9,
+        "first": 7,
+        "used": 0,
+        "survived": 6,
+        "hp": 171,
+        "mean_hp": 19.0,
+        "gained": 0,
+        "lost": 1
+      },
+      "ppo": {
+        "n": 9,
+        "first": 7,
+        "used": 11,
+        "survived": 7,
+        "hp": 179,
+        "mean_hp": 19.88888888888889,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "4": {
+      "dynamic": {
+        "n": 28,
+        "first": 28,
+        "used": 18,
+        "survived": 27,
+        "hp": 808,
+        "mean_hp": 28.857142857142858,
+        "gained": 1,
+        "lost": 1
+      },
+      "timed": {
+        "n": 28,
+        "first": 28,
+        "used": 15,
+        "survived": 27,
+        "hp": 805,
+        "mean_hp": 28.75,
+        "gained": 1,
+        "lost": 1
+      },
+      "plan": {
+        "n": 28,
+        "first": 28,
+        "used": 21,
+        "survived": 26,
+        "hp": 791,
+        "mean_hp": 28.25,
+        "gained": 1,
+        "lost": 2
+      },
+      "hold": {
+        "n": 28,
+        "first": 28,
+        "used": 0,
+        "survived": 28,
+        "hp": 821,
+        "mean_hp": 29.321428571428573,
+        "gained": 1,
+        "lost": 0
+      },
+      "ppo": {
+        "n": 28,
+        "first": 28,
+        "used": 28,
+        "survived": 27,
+        "hp": 829,
+        "mean_hp": 29.607142857142858,
+        "gained": 0,
+        "lost": 0
+      }
+    }
+  }
+}

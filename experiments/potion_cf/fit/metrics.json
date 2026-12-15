@@ -1,0 +1,199 @@
+{
+  "seeds": 48,
+  "used_seeds": 44,
+  "pairs": 104,
+  "unique_states": 210,
+  "folds": 4,
+  "oof": {
+    "unique_states": 210,
+    "all": {
+      "paired": {
+        "pairs": 104,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.4675978023828658,
+        "mean_delta": 0.0366243680506759,
+        "decisive": 22,
+        "correct": 11,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.5
+      },
+      "absolute_only": {
+        "pairs": 104,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.4673420277190984,
+        "mean_delta": 0.008725159682543894,
+        "decisive": 22,
+        "correct": 10,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.45454545454545453
+      },
+      "constant": {
+        "pairs": 104,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.46261239454544173,
+        "mean_delta": 0.002465589965589966,
+        "decisive": 22,
+        "correct": 0,
+        "tied_predictions": 22,
+        "direction_accuracy": 0.0
+      },
+      "v4": {
+        "pairs": 104,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.4612262837544516,
+        "mean_delta": 0.01669308662983731,
+        "decisive": 22,
+        "correct": 10,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.45454545454545453
+      }
+    },
+    "both_nonterminal": {
+      "paired": {
+        "pairs": 97,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.4793023541365135,
+        "mean_delta": 0.03217764147870272,
+        "decisive": 22,
+        "correct": 11,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.5
+      },
+      "absolute_only": {
+        "pairs": 97,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.47904391915976424,
+        "mean_delta": 0.0034625832660397688,
+        "decisive": 22,
+        "correct": 10,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.45454545454545453
+      },
+      "constant": {
+        "pairs": 97,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.47623956546190094,
+        "mean_delta": 0.0,
+        "decisive": 22,
+        "correct": 0,
+        "tied_predictions": 22,
+        "direction_accuracy": 0.0
+      },
+      "v4": {
+        "pairs": 97,
+        "use_wins": 13,
+        "hold_wins": 9,
+        "delta_rmse": 0.4766396368548,
+        "mean_delta": 0.017117124242366735,
+        "decisive": 22,
+        "correct": 10,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.45454545454545453
+      }
+    }
+  },
+  "test": {
+    "seeds": 16,
+    "used_seeds": 16,
+    "unique_states": 88,
+    "all": {
+      "paired": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.6017975451310574,
+        "mean_delta": 0.03551089728216111,
+        "decisive": 14,
+        "correct": 3,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.21428571428571427
+      },
+      "absolute_only": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5882564002340945,
+        "mean_delta": 0.003482119204117516,
+        "decisive": 14,
+        "correct": 5,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.35714285714285715
+      },
+      "constant": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5843487097907776,
+        "mean_delta": 0.0,
+        "decisive": 14,
+        "correct": 0,
+        "tied_predictions": 14,
+        "direction_accuracy": 0.0
+      },
+      "v4": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5955538168211937,
+        "mean_delta": 0.02361320237928887,
+        "decisive": 14,
+        "correct": 3,
+        "tied_predictions": 0,
+        "direction_accuracy": 0.21428571428571427
+      }
+    },
+    "both_nonterminal": {
+      "paired": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.6017975451310574,
+        "mean_delta": 0.03551089728216111,
+        "decisive": 14,
+        "correct": 3,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.21428571428571427
+      },
+      "absolute_only": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5882564002340945,
+        "mean_delta": 0.003482119204117516,
+        "decisive": 14,
+        "correct": 5,
+        "tied_predictions": 1,
+        "direction_accuracy": 0.35714285714285715
+      },
+      "constant": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5843487097907776,
+        "mean_delta": 0.0,
+        "decisive": 14,
+        "correct": 0,
+        "tied_predictions": 14,
+        "direction_accuracy": 0.0
+      },
+      "v4": {
+        "pairs": 41,
+        "use_wins": 4,
+        "hold_wins": 10,
+        "delta_rmse": 0.5955538168211937,
+        "mean_delta": 0.02361320237928887,
+        "decisive": 14,
+        "correct": 3,
+        "tied_predictions": 0,
+        "direction_accuracy": 0.21428571428571427
+      }
+    }
+  }
+}

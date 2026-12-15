@@ -1,0 +1,7 @@
+# Preserve the exact bytes recorded in each SHA256SUMS file.
+potion_value_v3/** -text whitespace=cr-at-eol
+potion_regret_v31/** -text whitespace=cr-at-eol
+
+# The batch archive records the SHA-256 of both fitted models.
+potion_cf/fit/model.json -text whitespace=cr-at-eol
+potion_v4/fit/model.json -text whitespace=cr-at-eol

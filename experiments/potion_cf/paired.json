@@ -1,0 +1,197 @@
+{
+  "n": 8,
+  "worlds": 2,
+  "ppo": {
+    "wins": 1,
+    "uses": 72,
+    "mean_floor": 38.875
+  },
+  "v4": {
+    "wins": 1,
+    "uses": 107,
+    "mean_floor": 39.375
+  },
+  "paired": {
+    "wins": 1,
+    "uses": 112,
+    "mean_floor": 41.375
+  },
+  "paired_vs_ppo": {
+    "gained": 1,
+    "lost": 1
+  },
+  "paired_vs_v4": {
+    "gained": 1,
+    "lost": 1
+  },
+  "decisions": {
+    "v4": {
+      "now": 59,
+      "ppo": 37,
+      "protect": 4
+    },
+    "paired": {
+      "now": 69,
+      "ppo": 29,
+      "protect": 5
+    }
+  },
+  "seeds": [
+    {
+      "seed": "V4E000008",
+      "ppo": {
+        "won": false,
+        "floor": 15,
+        "uses": 3
+      },
+      "v4": {
+        "won": false,
+        "floor": 47,
+        "uses": 23
+      },
+      "paired": {
+        "won": false,
+        "floor": 47,
+        "uses": 20
+      }
+    },
+    {
+      "seed": "V4E000009",
+      "ppo": {
+        "won": false,
+        "floor": 47,
+        "uses": 10
+      },
+      "v4": {
+        "won": true,
+        "floor": 47,
+        "uses": 19
+      },
+      "paired": {
+        "won": false,
+        "floor": 47,
+        "uses": 21
+      }
+    },
+    {
+      "seed": "V4E000010",
+      "ppo": {
+        "won": false,
+        "floor": 47,
+        "uses": 10
+      },
+      "v4": {
+        "won": false,
+        "floor": 32,
+        "uses": 11
+      },
+      "paired": {
+        "won": true,
+        "floor": 47,
+        "uses": 14
+      }
+    },
+    {
+      "seed": "V4E000011",
+      "ppo": {
+        "won": false,
+        "floor": 46,
+        "uses": 11
+      },
+      "v4": {
+        "won": false,
+        "floor": 47,
+        "uses": 13
+      },
+      "paired": {
+        "won": false,
+        "floor": 47,
+        "uses": 14
+      }
+    },
+    {
+      "seed": "V4E000012",
+      "ppo": {
+        "won": false,
+        "floor": 46,
+        "uses": 15
+      },
+      "v4": {
+        "won": false,
+        "floor": 32,
+        "uses": 10
+      },
+      "paired": {
+        "won": false,
+        "floor": 32,
+        "uses": 10
+      }
+    },
+    {
+      "seed": "V4E000013",
+      "ppo": {
+        "won": false,
+        "floor": 17,
+        "uses": 2
+      },
+      "v4": {
+        "won": false,
+        "floor": 17,
+        "uses": 2
+      },
+      "paired": {
+        "won": false,
+        "floor": 17,
+        "uses": 2
+      }
+    },
+    {
+      "seed": "V4E000014",
+      "ppo": {
+        "won": true,
+        "floor": 47,
+        "uses": 11
+      },
+      "v4": {
+        "won": false,
+        "floor": 46,
+        "uses": 14
+      },
+      "paired": {
+        "won": false,
+        "floor": 47,
+        "uses": 14
+      }
+    },
+    {
+      "seed": "V4E000015",
+      "ppo": {
+        "won": false,
+        "floor": 46,
+        "uses": 10
+      },
+      "v4": {
+        "won": false,
+        "floor": 47,
+        "uses": 15
+      },
+      "paired": {
+        "won": false,
+        "floor": 47,
+        "uses": 17
+      }
+    }
+  ],
+  "remove_one": {
+    "v4": {
+      "n": 1011,
+      "increased": 832,
+      "mean_delta": 0.013490886821667806
+    },
+    "paired": {
+      "n": 1011,
+      "increased": 943,
+      "mean_delta": 0.02797461621615344
+    }
+  }
+}

@@ -1,9 +1,11 @@
 using System.Text.Json;
+using Sts2Sim.Core.Commands;
 using Sts2Sim.Core.Entities.Players;
 using Sts2Sim.Core.Factories;
 using Sts2Sim.Core.Map;
 using Sts2Sim.Core.Models;
 using Sts2Sim.Core.Models.Characters;
+using Sts2Sim.Core.Models.Relics;
 using Sts2Sim.Core.Rewards;
 using Sts2Sim.Core.Rooms;
 using Sts2Sim.Core.Runs;
@@ -49,14 +51,43 @@ public sealed partial class ObsAdapter
         }
     }
 
+    static void SetPotionSlots(Player player, JsonElement req)
+    {
+        bool belt = req.TryGetProperty("belt", out var b) && b.GetBoolean();
+        if (belt) RelicCmd.Obtain(ModelDb.Relic<PotionBelt>(), player).GetAwaiter().GetResult();
+        if (req.TryGetProperty("capacity", out var size))
+        {
+            int capacity = size.GetInt32();
+            // A10 starts with two slots. The three slot relics grant +1, +2 and +4.
+            if (capacity is < 1 or > 9) throw new ArgumentException("Invalid potion capacity");
+            int delta = capacity - player.MaxPotionCount;
+            if (belt && delta != 0) throw new ArgumentException("Capacity does not match Potion Belt");
+            if (delta > 0) player.GrowPotionSlots(delta);
+            if (delta < 0) player.SubtractFromMaxPotionCount(-delta);
+        }
+
+        var potions = req.GetProperty("potions");
+        if (potions.GetArrayLength() > player.MaxPotionCount)
+            throw new ArgumentException("Potion list exceeds capacity");
+        // AddPotionInternal clones each canonical bottle into the first free slot.
+        // Reserve gaps until all later bottles have been placed, before starting combat.
+        var gaps = new List<PotionModel>();
+        foreach (var p in potions.EnumerateArray())
+        {
+            string id = p.GetString() ?? "BLOCK_POTION";
+            var owned = player.AddPotionInternal(ModelDb.GetById<PotionModel>(new ModelId("POTION", id)));
+            if (p.ValueKind == JsonValueKind.Null) gaps.Add(owned);
+        }
+        foreach (var gap in gaps) player.RemovePotionInternal(gap);
+    }
+
     internal Session StartPotionScene(JsonElement req)
     {
         var (run, player, room) = Fixture(req);
         int hp = req.GetProperty("hp").GetInt32();
         if (hp < 1 || hp > player.Creature.MaxHp) throw new ArgumentException("Invalid HP");
         player.Creature.SetCurrentHpInternal(hp);
-        foreach (var p in req.GetProperty("potions").EnumerateArray())
-            player.AddPotionInternal(ModelDb.GetById<PotionModel>(new ModelId("POTION", p.GetString()!)));
+        SetPotionSlots(player, req);
         foreach (var item in req.GetProperty("remove").EnumerateArray())
             player.Deck.RemoveInternal(player.Deck.Cards.First(c => c.Id.Entry == item.GetString()));
         foreach (var item in req.GetProperty("add").EnumerateArray())

@@ -148,6 +148,15 @@ impl Server {
             }
             if let Some(seed) = req["reseed"].as_u64().filter(|_| !r.choices.is_empty()) {
                 crate::reseed_run(r, seed as u32);
+                // Full-run potion probes score the first post-combat frame,
+                // which can already include gold. Never reuse the real reward roll.
+                if req["sample_rewards"].as_bool() == Some(true) {
+                    let rewards = sts2_core::DotNetRng::from_seed(seed ^ 0x52D0_1A4D);
+                    r.rm.run_state.rng.rewards = rewards.clone();
+                    if let Some(c) = r.rm.combat.as_mut() {
+                        c.run_rng.rewards = rewards;
+                    }
+                }
                 if let Some(f) = req["first"].as_u64() {
                     r.step(f as usize)?;
                 }

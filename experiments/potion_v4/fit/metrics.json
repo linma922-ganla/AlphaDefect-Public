@@ -1,0 +1,18 @@
+{
+  "runs": 63,
+  "used_runs": 63,
+  "wins": 12,
+  "states": 1062,
+  "folds": 4,
+  "state_win_rate": 0.23634651600753295,
+  "oof": {
+    "brier": 0.18550083220209018,
+    "logloss": 0.5625468526314024,
+    "mean_prediction": 0.240576936255267
+  },
+  "oof_constant": {
+    "brier": 0.18138845072573215,
+    "logloss": 0.5493467139847272,
+    "mean_prediction": 0.2376406002753452
+  }
+}

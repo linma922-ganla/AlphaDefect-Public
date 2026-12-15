@@ -11,7 +11,7 @@ use std::sync::{Mutex, OnceLock};
 pub const PAD: i32 = 0;
 pub const UNKNOWN: i32 = 1;
 
-const VOCAB_TXT: &str = include_str!("../../../../../catalog/vocab.txt");
+const VOCAB_TXT: &str = include_str!("../../../../../engine/catalog/vocab.txt");
 
 struct Vocab {
     ids: HashMap<&'static str, i32>,

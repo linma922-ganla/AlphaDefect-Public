@@ -1,0 +1,73 @@
+seed,capacity,potions,plans,blocked_step_slot,masked_actions,ppo_first_won,ppo_first_hp,ppo_first_used,ppo_last_won,ppo_last_hp,ppo_last_used,masked_ppo_first_won,masked_ppo_first_hp,masked_ppo_first_used,masked_ppo_last_won,masked_ppo_last_hp,masked_ppo_last_used,dynamic_first_won,dynamic_first_hp,dynamic_first_used,dynamic_last_won,dynamic_last_hp,dynamic_last_used,cards_first_won,cards_first_hp,cards_first_used,cards_last_won,cards_last_hp,cards_last_used
+PM0000100,2,"[""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,21,1,True,30,0,True,21,1,True,30,0,True,21,1,True,30,0,True,21,1
+PM0000101,2,"[""FIRE_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,22,1,True,30,0,True,22,1,True,30,0,True,22,1,True,30,0,True,22,1
+PM0000102,2,"[""EXPLOSIVE_AMPOULE""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,14,0,True,30,0,True,14,0,True,30,0,True,14,0,True,30,0,True,14,0
+PM0000103,2,"[""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,20,0,True,30,0,True,20,0,True,30,0,True,20,0,True,30,0,True,20,0
+PM0000104,2,"[""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,29,0,True,12,1,True,29,0,True,12,1,True,29,0,True,12,1,True,29,0,True,12,1
+PM0000105,2,"[""STRENGTH_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,27,0,True,21,1,True,27,0,True,21,1,True,27,0,True,21,1,True,27,0,True,21,1
+PM0000106,2,"[""FOCUS_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,22,0,True,20,1,True,22,0,True,20,1,True,22,0,True,20,1,True,22,0,True,20,1
+PM0000107,2,"[""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,29,0,True,27,1,True,29,0,True,27,1,True,29,0,True,27,1,True,29,0,True,27,1
+PM0000200,2,"[""BLOCK_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,26,0,True,17,1,True,26,0,True,17,1,True,26,0,True,17,1,True,26,0,True,17,1
+PM0000201,2,"[""BLOCK_POTION"", ""FIRE_POTION""]","[[0, ""01""], [4, ""00""], [8, ""00""]]",[],[],True,29,0,True,25,1,True,29,0,True,25,1,True,29,0,True,25,1,True,30,1,True,29,0
+PM0000202,2,"[""BLOCK_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""01""], [4, ""00""], [8, ""00""]]",[],[],True,25,0,True,25,1,True,25,0,True,25,1,True,25,0,True,25,1,True,30,1,True,27,1
+PM0000203,2,"[""BLOCK_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""10""], [6, ""00""]]",[],"[[0, ""BLOCK_POTION"", 5, 1]]",True,30,1,True,13,1,True,30,1,True,13,1,True,30,1,True,13,1,True,30,1,True,13,1
+PM0000204,2,"[""BLOCK_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,28,0,True,17,0,True,28,0,True,17,0,True,28,0,True,17,0,True,28,0,True,17,0
+PM0000205,2,"[""BLOCK_POTION"", ""STRENGTH_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1
+PM0000206,2,"[""BLOCK_POTION"", ""FOCUS_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,15,1,True,30,0,True,15,1,True,30,0,True,15,1,True,30,0,True,15,1
+PM0000207,2,"[""BLOCK_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,26,2,True,30,0,True,26,2,True,30,0,True,26,2,True,30,0,True,26,2
+PM0000208,2,"[""FIRE_POTION"", ""BLOCK_POTION""]","[[0, ""01""], [2, ""00""], [5, ""00""]]","[[0, 0], [1, 0]]","[[1, ""BLOCK_POTION"", 1, 1]]",True,29,2,True,12,0,True,29,1,True,19,1,True,29,1,True,19,1,True,29,1,True,19,1
+PM0000209,2,"[""FIRE_POTION"", ""FIRE_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,27,0,True,22,0,True,27,0,True,22,0,True,27,0,True,22,0,True,27,0,True,22,0
+PM0000210,2,"[""FIRE_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,29,0,True,11,2,True,29,0,True,11,2,True,29,0,True,11,2,True,29,0,True,11,2
+PM0000211,2,"[""FIRE_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]","[[9, 0]]",[],True,29,1,True,10,0,True,29,0,True,10,0,True,29,0,True,10,0,True,29,0,True,10,0
+PM0000212,2,"[""FIRE_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,20,2,True,30,0,True,20,2,True,30,0,True,20,2,True,30,0,True,20,2
+PM0000213,2,"[""FIRE_POTION"", ""STRENGTH_POTION""]","[[0, ""10""], [4, ""00""]]",[],[],True,30,0,True,23,0,True,30,0,True,23,0,True,30,1,True,23,0,True,30,1,True,23,0
+PM0000214,2,"[""FIRE_POTION"", ""FOCUS_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,30,1,True,30,0,True,30,1,True,30,0,True,30,1,True,30,0,True,30,1
+PM0000215,2,"[""FIRE_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""10""], [6, ""00""]]",[],"[[0, ""FIRE_POTION"", 5, 9]]",True,29,1,True,20,1,True,29,1,True,20,1,True,23,0,True,14,2,True,29,1,True,20,1
+PM0000216,2,"[""EXPLOSIVE_AMPOULE"", ""BLOCK_POTION""]","[[0, ""01""], [4, ""00""], [8, ""00""]]",[],[],True,22,0,True,22,2,True,22,0,True,22,2,True,30,1,True,9,1,True,30,1,True,9,1
+PM0000217,2,"[""EXPLOSIVE_AMPOULE"", ""FIRE_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,21,0,True,30,0,True,21,0,True,30,0,True,21,0,True,30,0,True,21,0
+PM0000218,2,"[""EXPLOSIVE_AMPOULE"", ""EXPLOSIVE_AMPOULE""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,19,0,True,30,0,True,19,0,True,30,0,True,19,0,True,30,0,True,19,0
+PM0000219,2,"[""EXPLOSIVE_AMPOULE"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1
+PM0000220,2,"[""EXPLOSIVE_AMPOULE"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""01""], [8, ""00""]]",[],[],True,22,0,True,19,0,True,22,0,True,19,0,True,22,0,True,19,0,True,30,1,True,27,0
+PM0000221,2,"[""EXPLOSIVE_AMPOULE"", ""STRENGTH_POTION""]","[[0, ""00""], [4, ""10""], [8, ""00""]]",[],[],True,28,0,True,25,2,True,28,0,True,25,2,True,28,0,True,25,2,True,30,1,True,25,1
+PM0000222,2,"[""EXPLOSIVE_AMPOULE"", ""FOCUS_POTION""]","[[0, ""00""], [4, ""00""]]",[],[],True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1,True,30,0,True,19,1
+PM0000223,2,"[""EXPLOSIVE_AMPOULE"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,17,2,True,30,0,True,17,2,True,30,0,True,17,2,True,30,0,True,17,2
+PM0000224,2,"[""ENERGY_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,28,0,True,26,0,True,28,0,True,26,0,True,28,0,True,26,0,True,28,0,True,26,0
+PM0000225,2,"[""ENERGY_POTION"", ""FIRE_POTION""]","[[0, ""00""], [4, ""00""], [8, ""01""]]","[[11, 0]]","[[1, ""FIRE_POTION"", 11, 3]]",True,21,1,True,10,0,True,30,1,True,29,1,True,15,0,True,14,2,True,30,1,True,29,1
+PM0000226,2,"[""ENERGY_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,20,0,True,13,2,True,20,0,True,13,2,True,20,0,True,13,2,True,20,0,True,13,2
+PM0000227,2,"[""ENERGY_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,11,0,True,30,0,True,11,0,True,30,0,True,11,0,True,30,0,True,11,0
+PM0000228,2,"[""ENERGY_POTION"", ""SWIFT_POTION""]","[[0, ""10""], [4, ""00""], [8, ""00""]]",[],[],True,28,0,True,19,1,True,28,0,True,19,1,True,28,0,True,19,1,True,30,1,True,21,1
+PM0000229,2,"[""ENERGY_POTION"", ""STRENGTH_POTION""]","[[0, ""00""], [4, ""01""], [8, ""10""]]",[],[],True,22,0,True,16,1,True,22,0,True,16,1,True,22,1,True,16,1,True,30,2,True,24,1
+PM0000230,2,"[""ENERGY_POTION"", ""FOCUS_POTION""]","[[0, ""10""], [4, ""10""], [8, ""10""]]",[],[],True,30,0,True,12,0,True,30,0,True,12,0,True,30,1,True,12,0,True,30,1,True,12,0
+PM0000231,2,"[""ENERGY_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,26,0,True,11,2,True,26,0,True,11,2,True,26,0,True,11,2,True,26,0,True,11,2
+PM0000232,2,"[""SWIFT_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,21,1,True,30,0,True,21,1,True,30,0,True,21,1,True,30,0,True,21,1
+PM0000233,2,"[""SWIFT_POTION"", ""FIRE_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,22,1,True,30,0,True,22,1,True,30,0,True,22,1,True,30,0,True,22,1
+PM0000234,2,"[""SWIFT_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""01""], [4, ""01""], [6, ""00""]]",[],"[[1, ""EXPLOSIVE_AMPOULE"", 5, -1]]",True,30,1,True,23,0,True,30,1,True,23,0,True,23,0,True,19,0,True,30,1,True,23,0
+PM0000235,2,"[""SWIFT_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""01""]]",[],[],True,26,0,True,21,1,True,26,0,True,21,1,True,26,0,True,21,1,True,30,1,True,24,1
+PM0000236,2,"[""SWIFT_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""01""]]",[],[],True,22,0,True,17,0,True,22,0,True,17,0,True,29,1,True,24,0,True,29,1,True,24,0
+PM0000237,2,"[""SWIFT_POTION"", ""STRENGTH_POTION""]","[[0, ""01""], [4, ""10""], [8, ""00""]]",[],[],True,21,0,True,8,2,True,21,0,True,8,2,True,21,1,True,8,1,True,21,1,True,8,1
+PM0000238,2,"[""SWIFT_POTION"", ""FOCUS_POTION""]","[[0, ""10""], [4, ""00""], [8, ""00""]]",[],[],True,27,0,True,17,0,True,27,0,True,17,0,True,30,1,True,20,0,True,27,0,True,17,0
+PM0000239,2,"[""SWIFT_POTION"", ""DEXTERITY_POTION""]","[[0, ""10""], [4, ""00""], [8, ""00""]]",[],[],True,22,0,True,8,1,True,22,0,True,8,1,True,22,0,True,8,1,True,27,1,True,16,1
+PM0000240,2,"[""STRENGTH_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""10""], [8, ""00""]]",[],[],True,27,0,True,12,2,True,27,0,True,12,2,True,30,1,True,26,0,True,30,1,True,26,0
+PM0000241,2,"[""STRENGTH_POTION"", ""FIRE_POTION""]","[[0, ""10""], [4, ""00""], [8, ""00""]]",[],[],True,29,0,True,22,2,True,29,0,True,22,2,True,29,1,True,27,1,True,29,1,True,27,1
+PM0000242,2,"[""STRENGTH_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""01""], [1, ""00""], [5, ""00""]]",[],"[[1, ""EXPLOSIVE_AMPOULE"", 0, -1]]",True,30,1,True,30,1,True,30,1,True,30,1,True,30,1,True,30,0,True,30,1,True,30,1
+PM0000243,2,"[""STRENGTH_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,23,0,True,6,1,True,23,0,True,6,1,True,23,0,True,6,1,True,23,0,True,6,1
+PM0000244,2,"[""STRENGTH_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,26,0,True,19,1,True,26,0,True,19,1,True,26,0,True,19,1,True,26,0,True,19,1
+PM0000245,2,"[""STRENGTH_POTION"", ""STRENGTH_POTION""]","[[0, ""00""], [4, ""00""]]",[],[],True,30,0,True,16,2,True,30,0,True,16,2,True,30,0,True,16,2,True,30,0,True,16,2
+PM0000246,2,"[""STRENGTH_POTION"", ""FOCUS_POTION""]","[[0, ""10""], [4, ""10""]]",[],[],True,30,0,True,18,1,True,30,0,True,18,1,True,30,1,True,18,1,True,30,1,True,18,1
+PM0000247,2,"[""STRENGTH_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,28,2,True,30,0,True,28,2,True,30,0,True,28,2,True,30,0,True,28,2
+PM0000248,2,"[""FOCUS_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,24,1,True,30,0,True,24,1,True,30,0,True,24,1,True,30,0,True,24,1
+PM0000249,2,"[""FOCUS_POTION"", ""FIRE_POTION""]","[[0, ""01""], [4, ""01""], [8, ""01""]]",[],[],True,28,0,True,27,1,True,28,0,True,27,1,True,30,1,True,29,1,True,30,1,True,29,1
+PM0000250,2,"[""FOCUS_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""01""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,16,1,True,30,0,True,16,1,True,30,0,True,16,1,True,30,1,True,16,1
+PM0000251,2,"[""FOCUS_POTION"", ""ENERGY_POTION""]","[[0, ""01""], [4, ""00""], [8, ""01""]]",[],[],True,26,0,True,26,1,True,26,0,True,26,1,True,26,0,True,26,1,True,27,1,True,27,1
+PM0000252,2,"[""FOCUS_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,16,1,True,30,0,True,16,1,True,30,0,True,16,1,True,30,0,True,16,1
+PM0000253,2,"[""FOCUS_POTION"", ""STRENGTH_POTION""]","[[0, ""01""], [4, ""01""], [6, ""00""]]",[],"[[1, ""STRENGTH_POTION"", 5, 1]]",True,30,1,True,16,0,True,30,1,True,16,0,True,30,1,True,16,0,True,30,1,True,16,0
+PM0000254,2,"[""FOCUS_POTION"", ""FOCUS_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,25,1,True,30,0,True,25,1,True,30,0,True,25,1,True,30,0,True,25,1
+PM0000255,2,"[""FOCUS_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""01""], [8, ""01""]]",[],[],True,30,0,True,12,1,True,30,0,True,12,1,True,30,1,True,14,1,True,30,1,True,14,1
+PM0000256,2,"[""DEXTERITY_POTION"", ""BLOCK_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,26,2,True,30,0,True,26,2,True,30,0,True,26,2,True,30,0,True,26,2
+PM0000257,2,"[""DEXTERITY_POTION"", ""FIRE_POTION""]","[[0, ""00""], [3, ""01""], [7, ""00""]]",[],[],True,30,0,True,17,0,True,30,0,True,17,0,True,30,0,True,17,0,True,30,1,True,19,1
+PM0000258,2,"[""DEXTERITY_POTION"", ""EXPLOSIVE_AMPOULE""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,29,1,True,30,0,True,29,1,True,30,0,True,29,1,True,30,0,True,29,1
+PM0000259,2,"[""DEXTERITY_POTION"", ""ENERGY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,27,0,True,3,1,True,27,0,True,3,1,True,27,0,True,3,1,True,27,0,True,3,1
+PM0000260,2,"[""DEXTERITY_POTION"", ""SWIFT_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,25,2,True,30,0,True,25,2,True,30,0,True,25,2,True,30,0,True,25,2
+PM0000261,2,"[""DEXTERITY_POTION"", ""STRENGTH_POTION""]","[[0, ""01""], [4, ""01""], [8, ""00""]]",[],[],True,27,0,True,19,2,True,27,0,True,19,2,True,30,1,True,14,1,True,30,1,True,14,1
+PM0000262,2,"[""DEXTERITY_POTION"", ""FOCUS_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]","[[0, 0]]",[],True,24,1,True,17,0,True,22,0,True,22,1,True,22,0,True,22,1,True,22,0,True,22,1
+PM0000263,2,"[""DEXTERITY_POTION"", ""DEXTERITY_POTION""]","[[0, ""00""], [4, ""00""], [8, ""00""]]",[],[],True,30,0,True,22,2,True,30,0,True,22,2,True,30,0,True,22,2,True,30,0,True,22,2

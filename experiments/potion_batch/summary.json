@@ -1,0 +1,345 @@
+{
+  "requested": 128,
+  "worlds": 2,
+  "seed_range": [
+    "V4E000016",
+    "V4E000143"
+  ],
+  "methods": {
+    "delta": "left minus right, win_rate in fractions",
+    "ci95": "paired seed percentile bootstrap, unadjusted",
+    "resamples": 20000,
+    "rng_seed": 20261215,
+    "mcnemar_p": "two-sided exact, unadjusted"
+  },
+  "complete": 127,
+  "excluded": {
+    "V4E000017": {
+      "ppo": "6000 actions at floor 35, decision SHOP",
+      "v4": "6000 actions at floor 35, decision SHOP",
+      "paired": "6000 actions at floor 35, decision SHOP"
+    }
+  },
+  "valid": {
+    "ppo": 127,
+    "v4": 127,
+    "paired": 127
+  },
+  "invalid": {
+    "ppo": 1,
+    "v4": 1,
+    "paired": 1
+  },
+  "arms": {
+    "ppo": {
+      "n": 127,
+      "wins": 23,
+      "win_rate": 0.18110236220472442,
+      "uses": 1138,
+      "mean_uses": 8.960629921259843,
+      "mean_floor": 38.75590551181102,
+      "plans": 0,
+      "decisions": {},
+      "fallback_reasons": {}
+    },
+    "v4": {
+      "n": 127,
+      "wins": 24,
+      "win_rate": 0.1889763779527559,
+      "uses": 1358,
+      "mean_uses": 10.692913385826772,
+      "mean_floor": 35.38582677165354,
+      "plans": 1366,
+      "decisions": {
+        "now": 816,
+        "ppo": 464,
+        "protect": 85,
+        "fallback": 1
+      },
+      "fallback_reasons": {
+        "combat_limit": 1
+      }
+    },
+    "paired": {
+      "n": 127,
+      "wins": 16,
+      "win_rate": 0.12598425196850394,
+      "uses": 1383,
+      "mean_uses": 10.88976377952756,
+      "mean_floor": 35.10236220472441,
+      "plans": 1274,
+      "decisions": {
+        "now": 842,
+        "ppo": 392,
+        "protect": 40
+      },
+      "fallback_reasons": {}
+    }
+  },
+  "comparisons": {
+    "paired_vs_ppo": {
+      "n": 127,
+      "gained": 6,
+      "lost": 13,
+      "both_won": 10,
+      "both_lost": 98,
+      "mcnemar_p": 0.1670684814453125,
+      "delta": {
+        "win_rate": -0.05511811023622047,
+        "mean_uses": 1.9291338582677164,
+        "mean_floor": -3.6535433070866143
+      },
+      "ci95": {
+        "win_rate": [
+          -0.12598425196850394,
+          0.007874015748031496
+        ],
+        "mean_uses": [
+          0.8267716535433071,
+          2.9763779527559056
+        ],
+        "mean_floor": [
+          -5.94488188976378,
+          -1.4330708661417322
+        ]
+      }
+    },
+    "paired_vs_v4": {
+      "n": 127,
+      "gained": 4,
+      "lost": 12,
+      "both_won": 12,
+      "both_lost": 99,
+      "mcnemar_p": 0.076812744140625,
+      "delta": {
+        "win_rate": -0.06299212598425197,
+        "mean_uses": 0.1968503937007874,
+        "mean_floor": -0.28346456692913385
+      },
+      "ci95": {
+        "win_rate": [
+          -0.12598425196850394,
+          0.0
+        ],
+        "mean_uses": [
+          -0.6614173228346457,
+          1.047244094488189
+        ],
+        "mean_floor": [
+          -2.0708661417322833,
+          1.5196850393700787
+        ]
+      }
+    },
+    "v4_vs_ppo": {
+      "n": 127,
+      "gained": 11,
+      "lost": 10,
+      "both_won": 13,
+      "both_lost": 93,
+      "mcnemar_p": 1.0,
+      "delta": {
+        "win_rate": 0.007874015748031496,
+        "mean_uses": 1.7322834645669292,
+        "mean_floor": -3.37007874015748
+      },
+      "ci95": {
+        "win_rate": [
+          -0.06299212598425197,
+          0.07874015748031496
+        ],
+        "mean_uses": [
+          0.6690944881889765,
+          2.7401574803149606
+        ],
+        "mean_floor": [
+          -5.566929133858268,
+          -1.2125984251968505
+        ]
+      }
+    }
+  },
+  "pairwise_available": {
+    "paired_vs_ppo": {
+      "arms": {
+        "paired": {
+          "n": 127,
+          "wins": 16,
+          "win_rate": 0.12598425196850394,
+          "uses": 1383,
+          "mean_uses": 10.88976377952756,
+          "mean_floor": 35.10236220472441,
+          "plans": 1274,
+          "decisions": {
+            "now": 842,
+            "ppo": 392,
+            "protect": 40
+          },
+          "fallback_reasons": {}
+        },
+        "ppo": {
+          "n": 127,
+          "wins": 23,
+          "win_rate": 0.18110236220472442,
+          "uses": 1138,
+          "mean_uses": 8.960629921259843,
+          "mean_floor": 38.75590551181102,
+          "plans": 0,
+          "decisions": {},
+          "fallback_reasons": {}
+        }
+      },
+      "comparison": {
+        "n": 127,
+        "gained": 6,
+        "lost": 13,
+        "both_won": 10,
+        "both_lost": 98,
+        "mcnemar_p": 0.1670684814453125,
+        "delta": {
+          "win_rate": -0.05511811023622047,
+          "mean_uses": 1.9291338582677164,
+          "mean_floor": -3.6535433070866143
+        },
+        "ci95": {
+          "win_rate": [
+            -0.12598425196850394,
+            0.007874015748031496
+          ],
+          "mean_uses": [
+            0.8267716535433071,
+            2.9763779527559056
+          ],
+          "mean_floor": [
+            -5.94488188976378,
+            -1.4330708661417322
+          ]
+        }
+      }
+    },
+    "paired_vs_v4": {
+      "arms": {
+        "paired": {
+          "n": 127,
+          "wins": 16,
+          "win_rate": 0.12598425196850394,
+          "uses": 1383,
+          "mean_uses": 10.88976377952756,
+          "mean_floor": 35.10236220472441,
+          "plans": 1274,
+          "decisions": {
+            "now": 842,
+            "ppo": 392,
+            "protect": 40
+          },
+          "fallback_reasons": {}
+        },
+        "v4": {
+          "n": 127,
+          "wins": 24,
+          "win_rate": 0.1889763779527559,
+          "uses": 1358,
+          "mean_uses": 10.692913385826772,
+          "mean_floor": 35.38582677165354,
+          "plans": 1366,
+          "decisions": {
+            "now": 816,
+            "ppo": 464,
+            "protect": 85,
+            "fallback": 1
+          },
+          "fallback_reasons": {
+            "combat_limit": 1
+          }
+        }
+      },
+      "comparison": {
+        "n": 127,
+        "gained": 4,
+        "lost": 12,
+        "both_won": 12,
+        "both_lost": 99,
+        "mcnemar_p": 0.076812744140625,
+        "delta": {
+          "win_rate": -0.06299212598425197,
+          "mean_uses": 0.1968503937007874,
+          "mean_floor": -0.28346456692913385
+        },
+        "ci95": {
+          "win_rate": [
+            -0.12598425196850394,
+            0.0
+          ],
+          "mean_uses": [
+            -0.6614173228346457,
+            1.047244094488189
+          ],
+          "mean_floor": [
+            -2.0708661417322833,
+            1.5196850393700787
+          ]
+        }
+      }
+    },
+    "v4_vs_ppo": {
+      "arms": {
+        "v4": {
+          "n": 127,
+          "wins": 24,
+          "win_rate": 0.1889763779527559,
+          "uses": 1358,
+          "mean_uses": 10.692913385826772,
+          "mean_floor": 35.38582677165354,
+          "plans": 1366,
+          "decisions": {
+            "now": 816,
+            "ppo": 464,
+            "protect": 85,
+            "fallback": 1
+          },
+          "fallback_reasons": {
+            "combat_limit": 1
+          }
+        },
+        "ppo": {
+          "n": 127,
+          "wins": 23,
+          "win_rate": 0.18110236220472442,
+          "uses": 1138,
+          "mean_uses": 8.960629921259843,
+          "mean_floor": 38.75590551181102,
+          "plans": 0,
+          "decisions": {},
+          "fallback_reasons": {}
+        }
+      },
+      "comparison": {
+        "n": 127,
+        "gained": 11,
+        "lost": 10,
+        "both_won": 13,
+        "both_lost": 93,
+        "mcnemar_p": 1.0,
+        "delta": {
+          "win_rate": 0.007874015748031496,
+          "mean_uses": 1.7322834645669292,
+          "mean_floor": -3.37007874015748
+        },
+        "ci95": {
+          "win_rate": [
+            -0.06299212598425197,
+            0.07874015748031496
+          ],
+          "mean_uses": [
+            0.6690944881889765,
+            2.7401574803149606
+          ],
+          "mean_floor": [
+            -5.566929133858268,
+            -1.2125984251968505
+          ]
+        }
+      }
+    }
+  }
+}
