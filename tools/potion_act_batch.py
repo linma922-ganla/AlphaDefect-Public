@@ -1,4 +1,4 @@
-"""Nine policies, identical seeds, original V4 paired rollouts and frozen PPO."""
+"""Selected policies, identical seeds, original V4 paired rollouts and frozen PPO."""
 
 from __future__ import annotations
 
@@ -66,7 +66,7 @@ def run(seed):
     agent.cache.clear()
     cache = {}
     row = {"seed": seed, "worlds": config.worlds, "errors": {}}
-    for key in ARMS:
+    for key in config.arms:
         try:
             with RunEnv(engine="rust") as env, RunEnv(engine="rust") as sim:
                 agent.sim = env
@@ -101,8 +101,11 @@ def main():
     cli.add_argument("--runs", type=int, default=64)
     cli.add_argument("--offset", type=int, default=144)
     cli.add_argument("--worlds", type=int, default=2)
+    cli.add_argument("--arms", choices=ARMS, nargs="+", default=list(ARMS))
     cli.add_argument("--fit", type=Path, default=ROOT / "experiments/potion_v42/fit")
     args = cli.parse_args()
+    if len(set(args.arms)) != len(args.arms) or not {"ppo", "v4"}.issubset(args.arms):
+        cli.error("Select both controls and do not repeat an arm")
     if (
         min(args.runs, args.worlds, args.workers) < 1
         or args.offset < 0
@@ -126,7 +129,7 @@ def main():
         "offset": args.offset,
         "runs": args.runs,
         "worlds": args.worlds,
-        "arms": list(ARMS),
+        "arms": args.arms,
         "hashes": dict(
             ppo=BASE, engine=sha(RUST_BIN), **{k: sha(v) for k, v in paths.items()}
         ),

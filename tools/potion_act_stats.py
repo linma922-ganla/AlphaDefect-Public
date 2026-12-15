@@ -18,12 +18,12 @@ COLUMNS = ("win_rate", "reach2", "reach3", "early_uses", "uses", "floor", "rewar
 COMPARISONS = [(a, "ppo") for a in ARMS[1:]] + [(a, "v4") for a in ARMS[2:]]
 
 
-def load(data, fit):
+def load(data, fit, arms=ARMS):
     data = Path(data)
     m = json.loads((data / "manifest.json").read_text())
     if (
         m["hashes"]["ppo"] != BASE
-        or m["arms"] != list(ARMS)
+        or m["arms"] != list(arms)
         or min(m["runs"], m["worlds"]) < 1
         or m["offset"] < 0
     ):
@@ -40,10 +40,10 @@ def load(data, fit):
         if (
             row["seed"] != seed
             or row["worlds"] != m["worlds"]
-            or {a for a in ARMS if row[a] is None} != set(row["errors"])
+            or {a for a in arms if row[a] is None} != set(row["errors"])
         ):
             raise ValueError(f"Invalid seed or coverage for {seed}")
-        for arm in ARMS:
+        for arm in arms:
             r = row[arm]
             if r is None:
                 if not row["errors"][arm]:
