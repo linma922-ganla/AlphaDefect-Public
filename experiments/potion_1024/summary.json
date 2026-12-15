@@ -1,0 +1,1026 @@
+{
+  "manifest": {
+    "offset": 208,
+    "runs": 1024,
+    "worlds": 2,
+    "arms": [
+      "ppo",
+      "v4",
+      "ABC"
+    ],
+    "hashes": {
+      "ppo": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+      "engine": "3014c3ebd3636a693fb94aaed6deb9a94abb539b36970021a1f677c956dd4104",
+      "v4": "84f51ad6b38b13b28aa6c301dd306d4b4bfb39c972a85625b5776eddf8fd0483",
+      "A": "499aa9c282184a53f2cfd664909da472d9639f950105ce501a5ea220e1358f82",
+      "AC": "48f65ad82f557dd16cbde40a26c649feb04dce5b62b6b739b8c5cb86d29f699a",
+      "B": "d84f2832b0e27e737e9018705e2004a4e4dd189bd8366761739a8b2961338296",
+      "BC": "50673ef584ebd016385444f06ef2bf8fd325137aaf9346130dc9081d3cd5d994",
+      "C": "1e675655b1abd600d4bf36abc8059953d1c10768d158a6b5d7fd045e2ec28803"
+    },
+    "matches_pilot_binary": true
+  },
+  "requested": 1024,
+  "complete": 982,
+  "excluded": {
+    "V4E000235": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000240": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000255": {
+      "v4": "6000 actions at floor 21, decision SHOP",
+      "ABC": "6000 actions at floor 21, decision SHOP"
+    },
+    "V4E000260": {
+      "ABC": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000286": {
+      "ppo": "6000 actions at floor 26, decision CARD_SELECT",
+      "v4": "6000 actions at floor 26, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 26, decision CARD_SELECT"
+    },
+    "V4E000298": {
+      "ppo": "6000 actions at floor 37, decision SHOP",
+      "ABC": "6000 actions at floor 37, decision SHOP"
+    },
+    "V4E000323": {
+      "v4": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000338": {
+      "v4": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000355": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000356": {
+      "v4": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000374": {
+      "ppo": "6000 actions at floor 30, decision SHOP"
+    },
+    "V4E000403": {
+      "ppo": "6000 actions at floor 35, decision SHOP",
+      "v4": "6000 actions at floor 21, decision SHOP",
+      "ABC": "6000 actions at floor 29, decision SHOP"
+    },
+    "V4E000416": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000460": {
+      "ppo": "6000 actions at floor 44, decision SHOP",
+      "v4": "6000 actions at floor 44, decision SHOP"
+    },
+    "V4E000484": {
+      "v4": "6000 actions at floor 46, decision COMBAT"
+    },
+    "V4E000514": {
+      "v4": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000515": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000521": {
+      "v4": "6000 actions at floor 46, decision COMBAT"
+    },
+    "V4E000532": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT",
+      "v4": "6000 actions at floor 24, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000558": {
+      "ABC": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000566": {
+      "ppo": "6000 actions at floor 43, decision SHOP"
+    },
+    "V4E000578": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000618": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000626": {
+      "v4": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000634": {
+      "ABC": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000666": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000677": {
+      "ppo": "6000 actions at floor 41, decision SHOP",
+      "v4": "6000 actions at floor 36, decision SHOP",
+      "ABC": "6000 actions at floor 36, decision SHOP"
+    },
+    "V4E000737": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT",
+      "v4": "6000 actions at floor 24, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E000787": {
+      "v4": "6000 actions at floor 19, decision SHOP",
+      "ABC": "6000 actions at floor 22, decision SHOP"
+    },
+    "V4E000868": {
+      "v4": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000948": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT",
+      "v4": "6000 actions at floor 23, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E000968": {
+      "ppo": "6000 actions at floor 27, decision CARD_SELECT",
+      "v4": "6000 actions at floor 27, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 27, decision CARD_SELECT"
+    },
+    "V4E001015": {
+      "ppo": "6000 actions at floor 23, decision CARD_SELECT",
+      "v4": "6000 actions at floor 23, decision CARD_SELECT",
+      "ABC": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E001019": {
+      "ppo": "6000 actions at floor 47, decision COMBAT"
+    },
+    "V4E001036": {
+      "v4": "6000 actions at floor 44, decision SHOP"
+    },
+    "V4E001067": {
+      "v4": "6000 actions at floor 43, decision COMBAT"
+    },
+    "V4E001079": {
+      "v4": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E001113": {
+      "ppo": "6000 actions at floor 24, decision CARD_SELECT"
+    },
+    "V4E001120": {
+      "ppo": "6000 actions at floor 30, decision COMBAT"
+    },
+    "V4E001128": {
+      "ABC": "6000 actions at floor 23, decision CARD_SELECT"
+    },
+    "V4E001170": {
+      "ppo": "6000 actions at floor 29, decision SHOP"
+    },
+    "V4E001219": {
+      "ppo": "6000 actions at floor 27, decision SHOP"
+    }
+  },
+  "methods": {
+    "primary": "complete seeds, each search policy against PPO",
+    "secondary": "contrasts among search policies",
+    "p": "two-sided exact McNemar, Holm within each family",
+    "ci95": "paired seed percentile bootstrap, individual intervals",
+    "resamples": 20000,
+    "rng_seed": 20261215,
+    "units": "proportions, potion uses per run, floor",
+    "block_size": 128
+  },
+  "arms": {
+    "ppo": {
+      "n": 982,
+      "wins": 201,
+      "win_rate": 0.20468431771894094,
+      "uses": 8728,
+      "mean_uses": 8.887983706720977,
+      "mean_floor": 39.29327902240326,
+      "plans": 0,
+      "decisions": {},
+      "fallback_reasons": {},
+      "reach2": 889,
+      "reach3": 685,
+      "early_uses": 1208
+    },
+    "v4": {
+      "n": 982,
+      "wins": 152,
+      "win_rate": 0.15478615071283094,
+      "uses": 10996,
+      "mean_uses": 11.19755600814664,
+      "mean_floor": 37.04989816700611,
+      "plans": 11103,
+      "decisions": {
+        "now": 6629,
+        "ppo": 3788,
+        "protect": 684,
+        "fallback": 2
+      },
+      "fallback_reasons": {
+        "combat_limit": 2
+      },
+      "reach2": 854,
+      "reach3": 593,
+      "early_uses": 3324
+    },
+    "ABC": {
+      "n": 982,
+      "wins": 161,
+      "win_rate": 0.16395112016293278,
+      "uses": 10739,
+      "mean_uses": 10.935845213849287,
+      "mean_floor": 37.65987780040733,
+      "plans": 12627,
+      "decisions": {
+        "now": 5862,
+        "ppo": 5488,
+        "protect": 1271,
+        "fallback": 6
+      },
+      "fallback_reasons": {
+        "combat_limit": 6
+      },
+      "reach2": 865,
+      "reach3": 618,
+      "early_uses": 2741
+    }
+  },
+  "all_attempts": {
+    "ppo": {
+      "resolved": 999,
+      "unresolved": 25,
+      "confirmed_wins": 204,
+      "errors": {
+        "6000 actions at floor 23, decision CARD_SELECT": 7,
+        "6000 actions at floor 24, decision CARD_SELECT": 6,
+        "6000 actions at floor 26, decision CARD_SELECT": 1,
+        "6000 actions at floor 37, decision SHOP": 1,
+        "6000 actions at floor 30, decision SHOP": 1,
+        "6000 actions at floor 35, decision SHOP": 1,
+        "6000 actions at floor 44, decision SHOP": 1,
+        "6000 actions at floor 43, decision SHOP": 1,
+        "6000 actions at floor 41, decision SHOP": 1,
+        "6000 actions at floor 27, decision CARD_SELECT": 1,
+        "6000 actions at floor 47, decision COMBAT": 1,
+        "6000 actions at floor 30, decision COMBAT": 1,
+        "6000 actions at floor 29, decision SHOP": 1,
+        "6000 actions at floor 27, decision SHOP": 1
+      }
+    },
+    "v4": {
+      "resolved": 1002,
+      "unresolved": 22,
+      "confirmed_wins": 152,
+      "errors": {
+        "6000 actions at floor 21, decision SHOP": 2,
+        "6000 actions at floor 26, decision CARD_SELECT": 1,
+        "6000 actions at floor 24, decision CARD_SELECT": 5,
+        "6000 actions at floor 23, decision CARD_SELECT": 6,
+        "6000 actions at floor 44, decision SHOP": 2,
+        "6000 actions at floor 46, decision COMBAT": 2,
+        "6000 actions at floor 36, decision SHOP": 1,
+        "6000 actions at floor 19, decision SHOP": 1,
+        "6000 actions at floor 27, decision CARD_SELECT": 1,
+        "6000 actions at floor 43, decision COMBAT": 1
+      }
+    },
+    "ABC": {
+      "resolved": 1008,
+      "unresolved": 16,
+      "confirmed_wins": 165,
+      "errors": {
+        "6000 actions at floor 21, decision SHOP": 1,
+        "6000 actions at floor 23, decision CARD_SELECT": 5,
+        "6000 actions at floor 26, decision CARD_SELECT": 1,
+        "6000 actions at floor 37, decision SHOP": 1,
+        "6000 actions at floor 29, decision SHOP": 1,
+        "6000 actions at floor 24, decision CARD_SELECT": 4,
+        "6000 actions at floor 36, decision SHOP": 1,
+        "6000 actions at floor 22, decision SHOP": 1,
+        "6000 actions at floor 27, decision CARD_SELECT": 1
+      }
+    }
+  },
+  "blocks": [
+    {
+      "first": "V4E000208",
+      "last": "V4E000335",
+      "complete": 121,
+      "wins": {
+        "ppo": 23,
+        "v4": 16,
+        "ABC": 22
+      }
+    },
+    {
+      "first": "V4E000336",
+      "last": "V4E000463",
+      "complete": 121,
+      "wins": {
+        "ppo": 25,
+        "v4": 18,
+        "ABC": 22
+      }
+    },
+    {
+      "first": "V4E000464",
+      "last": "V4E000591",
+      "complete": 120,
+      "wins": {
+        "ppo": 29,
+        "v4": 17,
+        "ABC": 20
+      }
+    },
+    {
+      "first": "V4E000592",
+      "last": "V4E000719",
+      "complete": 123,
+      "wins": {
+        "ppo": 19,
+        "v4": 24,
+        "ABC": 17
+      }
+    },
+    {
+      "first": "V4E000720",
+      "last": "V4E000847",
+      "complete": 126,
+      "wins": {
+        "ppo": 26,
+        "v4": 19,
+        "ABC": 21
+      }
+    },
+    {
+      "first": "V4E000848",
+      "last": "V4E000975",
+      "complete": 125,
+      "wins": {
+        "ppo": 31,
+        "v4": 14,
+        "ABC": 22
+      }
+    },
+    {
+      "first": "V4E000976",
+      "last": "V4E001103",
+      "complete": 123,
+      "wins": {
+        "ppo": 29,
+        "v4": 31,
+        "ABC": 19
+      }
+    },
+    {
+      "first": "V4E001104",
+      "last": "V4E001231",
+      "complete": 123,
+      "wins": {
+        "ppo": 19,
+        "v4": 13,
+        "ABC": 18
+      }
+    }
+  ],
+  "primary": {
+    "v4-ppo": {
+      "n": 982,
+      "left_wins": 152,
+      "right_wins": 201,
+      "gained": 88,
+      "lost": 137,
+      "delta": -0.04989816700610998,
+      "p": 0.0013221270635353569,
+      "ci95": {
+        "win_rate": [
+          -0.08044806517311609,
+          -0.020366598778004064
+        ],
+        "reach2": [
+          -0.05906313645621186,
+          -0.012219959266802527
+        ],
+        "reach3": [
+          -0.12935336048879834,
+          -0.05804480651731159
+        ],
+        "early_uses": [
+          2.071283095723014,
+          2.2382892057026478
+        ],
+        "uses": [
+          1.9256619144602851,
+          2.684317718940937
+        ],
+        "floor": [
+          -3.0631619144602875,
+          -1.4205702647657856
+        ]
+      },
+      "mean_change": {
+        "win_rate": -0.04989816700610998,
+        "reach2": -0.035641547861507125,
+        "reach3": -0.09368635437881874,
+        "early_uses": 2.1547861507128308,
+        "uses": 2.309572301425662,
+        "floor": -2.243380855397149
+      },
+      "pairwise": {
+        "n": 986,
+        "left_wins": 152,
+        "right_wins": 202,
+        "gained": 88,
+        "lost": 138,
+        "delta": -0.05070993914807302,
+        "ci95": [
+          -0.08012170385395538,
+          -0.02129817444219067
+        ],
+        "p": 0.0010709327376608071
+      },
+      "missing_bounds": [
+        -0.0751953125,
+        -0.029296875
+      ],
+      "halves": [
+        {
+          "n": 485,
+          "left_wins": 75,
+          "right_wins": 96,
+          "gained": 45,
+          "lost": 66,
+          "delta": -0.04329896907216495
+        },
+        {
+          "n": 497,
+          "left_wins": 77,
+          "right_wins": 105,
+          "gained": 43,
+          "lost": 71,
+          "delta": -0.056338028169014086
+        }
+      ],
+      "blocks": [
+        {
+          "n": 121,
+          "left_wins": 16,
+          "right_wins": 23,
+          "gained": 12,
+          "lost": 19,
+          "delta": -0.05785123966942149
+        },
+        {
+          "n": 121,
+          "left_wins": 18,
+          "right_wins": 25,
+          "gained": 13,
+          "lost": 20,
+          "delta": -0.05785123966942149
+        },
+        {
+          "n": 120,
+          "left_wins": 17,
+          "right_wins": 29,
+          "gained": 7,
+          "lost": 19,
+          "delta": -0.1
+        },
+        {
+          "n": 123,
+          "left_wins": 24,
+          "right_wins": 19,
+          "gained": 13,
+          "lost": 8,
+          "delta": 0.04065040650406504
+        },
+        {
+          "n": 126,
+          "left_wins": 19,
+          "right_wins": 26,
+          "gained": 11,
+          "lost": 18,
+          "delta": -0.05555555555555555
+        },
+        {
+          "n": 125,
+          "left_wins": 14,
+          "right_wins": 31,
+          "gained": 6,
+          "lost": 23,
+          "delta": -0.136
+        },
+        {
+          "n": 123,
+          "left_wins": 31,
+          "right_wins": 29,
+          "gained": 18,
+          "lost": 16,
+          "delta": 0.016260162601626018
+        },
+        {
+          "n": 123,
+          "left_wins": 13,
+          "right_wins": 19,
+          "gained": 8,
+          "lost": 14,
+          "delta": -0.04878048780487805
+        }
+      ],
+      "omitted": [
+        {
+          "n": 861,
+          "left_wins": 136,
+          "right_wins": 178,
+          "gained": 76,
+          "lost": 118,
+          "delta": -0.04878048780487805
+        },
+        {
+          "n": 861,
+          "left_wins": 134,
+          "right_wins": 176,
+          "gained": 75,
+          "lost": 117,
+          "delta": -0.04878048780487805
+        },
+        {
+          "n": 862,
+          "left_wins": 135,
+          "right_wins": 172,
+          "gained": 81,
+          "lost": 118,
+          "delta": -0.042923433874709975
+        },
+        {
+          "n": 859,
+          "left_wins": 128,
+          "right_wins": 182,
+          "gained": 75,
+          "lost": 129,
+          "delta": -0.06286379511059371
+        },
+        {
+          "n": 856,
+          "left_wins": 133,
+          "right_wins": 175,
+          "gained": 77,
+          "lost": 119,
+          "delta": -0.04906542056074766
+        },
+        {
+          "n": 857,
+          "left_wins": 138,
+          "right_wins": 170,
+          "gained": 82,
+          "lost": 114,
+          "delta": -0.03733955659276546
+        },
+        {
+          "n": 859,
+          "left_wins": 121,
+          "right_wins": 172,
+          "gained": 70,
+          "lost": 121,
+          "delta": -0.059371362048894066
+        },
+        {
+          "n": 859,
+          "left_wins": 139,
+          "right_wins": 182,
+          "gained": 80,
+          "lost": 123,
+          "delta": -0.050058207217694994
+        }
+      ],
+      "positive_blocks": 2,
+      "holm_p": 0.0026442541270707137,
+      "stable_gain": false,
+      "positive_under_all_missing_assignments": false
+    },
+    "ABC-ppo": {
+      "n": 982,
+      "left_wins": 161,
+      "right_wins": 201,
+      "gained": 95,
+      "lost": 135,
+      "delta": -0.04073319755600815,
+      "p": 0.009970063452442342,
+      "ci95": {
+        "win_rate": [
+          -0.07128309572301425,
+          -0.010183299389002032
+        ],
+        "reach2": [
+          -0.046843177189409335,
+          -0.0020366598778003286
+        ],
+        "reach3": [
+          -0.10386965376782076,
+          -0.03258655804480648
+        ],
+        "early_uses": [
+          1.4745417515274948,
+          1.6486761710794295
+        ],
+        "uses": [
+          1.6781822810590623,
+          2.420570264765784
+        ],
+        "floor": [
+          -2.4226069246435884,
+          -0.8339867617107927
+        ]
+      },
+      "mean_change": {
+        "win_rate": -0.04073319755600815,
+        "reach2": -0.024439918533604887,
+        "reach3": -0.06822810590631365,
+        "early_uses": 1.5610997963340123,
+        "uses": 2.0478615071283097,
+        "floor": -1.6334012219959266
+      },
+      "pairwise": {
+        "n": 993,
+        "left_wins": 163,
+        "right_wins": 202,
+        "gained": 97,
+        "lost": 136,
+        "delta": -0.03927492447129909,
+        "ci95": [
+          -0.06948640483383686,
+          -0.00906344410876133
+        ],
+        "p": 0.012626539820249572
+      },
+      "missing_bounds": [
+        -0.0625,
+        -0.0224609375
+      ],
+      "halves": [
+        {
+          "n": 485,
+          "left_wins": 81,
+          "right_wins": 96,
+          "gained": 45,
+          "lost": 60,
+          "delta": -0.030927835051546393
+        },
+        {
+          "n": 497,
+          "left_wins": 80,
+          "right_wins": 105,
+          "gained": 50,
+          "lost": 75,
+          "delta": -0.05030181086519115
+        }
+      ],
+      "blocks": [
+        {
+          "n": 121,
+          "left_wins": 22,
+          "right_wins": 23,
+          "gained": 12,
+          "lost": 13,
+          "delta": -0.008264462809917356
+        },
+        {
+          "n": 121,
+          "left_wins": 22,
+          "right_wins": 25,
+          "gained": 14,
+          "lost": 17,
+          "delta": -0.024793388429752067
+        },
+        {
+          "n": 120,
+          "left_wins": 20,
+          "right_wins": 29,
+          "gained": 8,
+          "lost": 17,
+          "delta": -0.075
+        },
+        {
+          "n": 123,
+          "left_wins": 17,
+          "right_wins": 19,
+          "gained": 11,
+          "lost": 13,
+          "delta": -0.016260162601626018
+        },
+        {
+          "n": 126,
+          "left_wins": 21,
+          "right_wins": 26,
+          "gained": 16,
+          "lost": 21,
+          "delta": -0.03968253968253968
+        },
+        {
+          "n": 125,
+          "left_wins": 22,
+          "right_wins": 31,
+          "gained": 12,
+          "lost": 21,
+          "delta": -0.072
+        },
+        {
+          "n": 123,
+          "left_wins": 19,
+          "right_wins": 29,
+          "gained": 12,
+          "lost": 22,
+          "delta": -0.08130081300813008
+        },
+        {
+          "n": 123,
+          "left_wins": 18,
+          "right_wins": 19,
+          "gained": 10,
+          "lost": 11,
+          "delta": -0.008130081300813009
+        }
+      ],
+      "omitted": [
+        {
+          "n": 861,
+          "left_wins": 139,
+          "right_wins": 178,
+          "gained": 83,
+          "lost": 122,
+          "delta": -0.04529616724738676
+        },
+        {
+          "n": 861,
+          "left_wins": 139,
+          "right_wins": 176,
+          "gained": 81,
+          "lost": 118,
+          "delta": -0.0429732868757259
+        },
+        {
+          "n": 862,
+          "left_wins": 141,
+          "right_wins": 172,
+          "gained": 87,
+          "lost": 118,
+          "delta": -0.03596287703016241
+        },
+        {
+          "n": 859,
+          "left_wins": 144,
+          "right_wins": 182,
+          "gained": 84,
+          "lost": 122,
+          "delta": -0.04423748544819558
+        },
+        {
+          "n": 856,
+          "left_wins": 140,
+          "right_wins": 175,
+          "gained": 79,
+          "lost": 114,
+          "delta": -0.04088785046728972
+        },
+        {
+          "n": 857,
+          "left_wins": 139,
+          "right_wins": 170,
+          "gained": 83,
+          "lost": 114,
+          "delta": -0.03617269544924154
+        },
+        {
+          "n": 859,
+          "left_wins": 142,
+          "right_wins": 172,
+          "gained": 83,
+          "lost": 113,
+          "delta": -0.034924330616996506
+        },
+        {
+          "n": 859,
+          "left_wins": 143,
+          "right_wins": 182,
+          "gained": 85,
+          "lost": 124,
+          "delta": -0.04540162980209546
+        }
+      ],
+      "positive_blocks": 0,
+      "holm_p": 0.009970063452442342,
+      "stable_gain": false,
+      "positive_under_all_missing_assignments": false
+    }
+  },
+  "secondary": {
+    "ABC-v4": {
+      "n": 982,
+      "left_wins": 161,
+      "right_wins": 152,
+      "gained": 104,
+      "lost": 95,
+      "delta": 0.009164969450101833,
+      "p": 0.5707535104620824,
+      "ci95": {
+        "win_rate": [
+          -0.01934826883910387,
+          0.03767820773930754
+        ],
+        "reach2": [
+          -0.009164969450101815,
+          0.03258655804480648
+        ],
+        "reach3": [
+          -0.008146639511201648,
+          0.060081466395112026
+        ],
+        "early_uses": [
+          -0.6507128309572301,
+          -0.5376782077393076
+        ],
+        "uses": [
+          -0.5804480651731154,
+          0.07232688391038611
+        ],
+        "floor": [
+          -0.12629837067210248,
+          1.3625509164969474
+        ]
+      },
+      "mean_change": {
+        "win_rate": 0.009164969450101833,
+        "reach2": 0.01120162932790224,
+        "reach3": 0.025458248472505093,
+        "early_uses": -0.5936863543788188,
+        "uses": -0.26171079429735233,
+        "floor": 0.609979633401222
+      },
+      "pairwise": {
+        "n": 996,
+        "left_wins": 163,
+        "right_wins": 152,
+        "gained": 106,
+        "lost": 95,
+        "delta": 0.01104417670682731,
+        "ci95": [
+          -0.01706827309236948,
+          0.0391566265060241
+        ],
+        "p": 0.4806879226368219
+      },
+      "missing_bounds": [
+        -0.0087890625,
+        0.0283203125
+      ],
+      "halves": [
+        {
+          "n": 485,
+          "left_wins": 81,
+          "right_wins": 75,
+          "gained": 56,
+          "lost": 50,
+          "delta": 0.012371134020618556
+        },
+        {
+          "n": 497,
+          "left_wins": 80,
+          "right_wins": 77,
+          "gained": 48,
+          "lost": 45,
+          "delta": 0.006036217303822937
+        }
+      ],
+      "blocks": [
+        {
+          "n": 121,
+          "left_wins": 22,
+          "right_wins": 16,
+          "gained": 17,
+          "lost": 11,
+          "delta": 0.049586776859504134
+        },
+        {
+          "n": 121,
+          "left_wins": 22,
+          "right_wins": 18,
+          "gained": 16,
+          "lost": 12,
+          "delta": 0.03305785123966942
+        },
+        {
+          "n": 120,
+          "left_wins": 20,
+          "right_wins": 17,
+          "gained": 15,
+          "lost": 12,
+          "delta": 0.025
+        },
+        {
+          "n": 123,
+          "left_wins": 17,
+          "right_wins": 24,
+          "gained": 8,
+          "lost": 15,
+          "delta": -0.056910569105691054
+        },
+        {
+          "n": 126,
+          "left_wins": 21,
+          "right_wins": 19,
+          "gained": 12,
+          "lost": 10,
+          "delta": 0.015873015873015872
+        },
+        {
+          "n": 125,
+          "left_wins": 22,
+          "right_wins": 14,
+          "gained": 16,
+          "lost": 8,
+          "delta": 0.064
+        },
+        {
+          "n": 123,
+          "left_wins": 19,
+          "right_wins": 31,
+          "gained": 10,
+          "lost": 22,
+          "delta": -0.0975609756097561
+        },
+        {
+          "n": 123,
+          "left_wins": 18,
+          "right_wins": 13,
+          "gained": 10,
+          "lost": 5,
+          "delta": 0.04065040650406504
+        }
+      ],
+      "omitted": [
+        {
+          "n": 861,
+          "left_wins": 139,
+          "right_wins": 136,
+          "gained": 87,
+          "lost": 84,
+          "delta": 0.003484320557491289
+        },
+        {
+          "n": 861,
+          "left_wins": 139,
+          "right_wins": 134,
+          "gained": 88,
+          "lost": 83,
+          "delta": 0.005807200929152149
+        },
+        {
+          "n": 862,
+          "left_wins": 141,
+          "right_wins": 135,
+          "gained": 89,
+          "lost": 83,
+          "delta": 0.0069605568445475635
+        },
+        {
+          "n": 859,
+          "left_wins": 144,
+          "right_wins": 128,
+          "gained": 96,
+          "lost": 80,
+          "delta": 0.018626309662398137
+        },
+        {
+          "n": 856,
+          "left_wins": 140,
+          "right_wins": 133,
+          "gained": 92,
+          "lost": 85,
+          "delta": 0.008177570093457943
+        },
+        {
+          "n": 857,
+          "left_wins": 139,
+          "right_wins": 138,
+          "gained": 88,
+          "lost": 87,
+          "delta": 0.0011668611435239206
+        },
+        {
+          "n": 859,
+          "left_wins": 142,
+          "right_wins": 121,
+          "gained": 94,
+          "lost": 73,
+          "delta": 0.024447031431897557
+        },
+        {
+          "n": 859,
+          "left_wins": 143,
+          "right_wins": 139,
+          "gained": 94,
+          "lost": 90,
+          "delta": 0.004656577415599534
+        }
+      ],
+      "positive_blocks": 6,
+      "holm_p": 0.5707535104620824,
+      "stable_gain": false,
+      "positive_under_all_missing_assignments": false
+    }
+  }
+}

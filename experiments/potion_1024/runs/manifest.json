@@ -1,0 +1,20 @@
+{
+  "offset": 208,
+  "runs": 1024,
+  "worlds": 2,
+  "arms": [
+    "ppo",
+    "v4",
+    "ABC"
+  ],
+  "hashes": {
+    "ppo": "f51545673c578e0d2970a3cf1fd5cb47fd894bc4bbbdcfe962c2b472828ac44e",
+    "engine": "3014c3ebd3636a693fb94aaed6deb9a94abb539b36970021a1f677c956dd4104",
+    "v4": "84f51ad6b38b13b28aa6c301dd306d4b4bfb39c972a85625b5776eddf8fd0483",
+    "A": "499aa9c282184a53f2cfd664909da472d9639f950105ce501a5ea220e1358f82",
+    "AC": "48f65ad82f557dd16cbde40a26c649feb04dce5b62b6b739b8c5cb86d29f699a",
+    "B": "d84f2832b0e27e737e9018705e2004a4e4dd189bd8366761739a8b2961338296",
+    "BC": "50673ef584ebd016385444f06ef2bf8fd325137aaf9346130dc9081d3cd5d994",
+    "C": "1e675655b1abd600d4bf36abc8059953d1c10768d158a6b5d7fd045e2ec28803"
+  }
+}
